@@ -1,8 +1,8 @@
 {
-  "locationId": 23,
-  "zone": "Gun Van Location #23",
-  "description": "Parking garage south of Oriental Theater, Downtown Vinewood",
-  "mapPath": "map_23.jpg",
+  "locationId": 11,
+  "zone": "Gun Van Location #11",
+  "description": "Thomson Scrapyard",
+  "mapPath": "map_11.jpg",
   "inventory": [
     "Combat Shotgun: -10 %",
     "Precision Rifle: -10 %",
@@ -19,6 +19,6 @@
     "Heavy Armor: -10 %",
     "Super Heavy Armor: -10 %"
   ],
-  "updatedAt": "2026-11-27T16:56:24.805Z",
+  "updatedAt": "2026-11-28T15:47:20.381Z",
   "source": "gtamap.net"
 }
