@@ -1,8 +1,8 @@
 {
-  "locationId": 11,
-  "zone": "Gun Van Location #11",
-  "description": "Thomson Scrapyard",
-  "mapPath": "map_11.jpg",
+  "locationId": 7,
+  "zone": "Gun Van Location #7",
+  "description": "Paleto Forest Lumber Yard",
+  "mapPath": "map_7.jpg",
   "inventory": [
     "Combat Shotgun: -10 %",
     "Precision Rifle: -10 %",
@@ -19,6 +19,6 @@
     "Heavy Armor: -10 %",
     "Super Heavy Armor: -10 %"
   ],
-  "updatedAt": "2026-11-28T15:47:20.381Z",
+  "updatedAt": "2026-11-29T15:49:12.466Z",
   "source": "gtamap.net"
 }
