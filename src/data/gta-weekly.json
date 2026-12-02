@@ -1,82 +1,66 @@
 {
-  "eventTitle": "Supporting Characters Week",
-  "weekEnding": "December 2, 2026",
-  "eventDates": "November 12–December 2, 2026",
-  "fibFile": "The Brute Force File",
+  "eventTitle": "Holiday Season Kickoff",
+  "weekEnding": "December 9, 2026",
+  "eventDates": "December 3–9, 2026",
+  "fibFile": "The Black Box File",
   "primaryTargets": [
-    "In Excess of Success",
-    "What are Melons?",
-    "Breathless"
+    "Teckels",
+    "A Cast of Characters",
+    "Mi O Melee"
   ],
-  "weeklyChallenge": "Win two Stunt Races to get GTA$100,000",
-  "podium": "Karin Everon",
-  "prizeRide": "Western Powersurge",
-  "prizeRideRequirement": "Place Top 4 in the LS Car Meet Series for two days in a row",
+  "weeklyChallenge": "Complete five FIB Files to get GTA$100,000",
+  "podium": "Grotti Itali GTO",
+  "prizeRide": "Vapid Clique Wagon",
+  "prizeRideRequirement": "Place Top 3 in the LS Car Meet Series for four days in a row",
   "weeklyRewards": [
-    "Win two Stunt Races to receive GTA$100,000",
-    "2X GTA$ & RP on all Contact Missions (4X for GTA+ Members through December 2)",
-    "4X GTA$ & RP on Freemode Challenges"
+    "Complete five FIB Files to receive GTA$100,000",
+    "3X GTA$ & RP on Operation Paper Trail and Money Laundering Missions",
+    "2X GTA$ & RP on all FIB Files"
   ],
   "bonuses": [
     {
-      "category": "4X GTA$ & RP",
-      "name": "Freemode Challenges",
-      "value": "4X"
-    },
-    {
       "category": "3X GTA$ & RP",
-      "name": "Stunt Race Series",
+      "name": "Operation Paper Trail",
       "value": "3X"
     },
     {
       "category": "3X GTA$ & RP",
-      "name": "Community Series",
+      "name": "Money Laundering Missions",
       "value": "3X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "All Contact Missions via Madrazo, Gerald, Simeon, Lamar, Lester, Trevor & Ron (4X for GTA+ Members through December 2)",
-      "value": "2X / 4X GTA+"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Madrazo's Dispatch Services",
+      "name": "All FIB Files",
       "value": "2X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "Gerald's Last Play",
+      "name": "Hunting Pack (Remix) (Featured Series)",
       "value": "2X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "Premium Deluxe Repo Work",
-      "value": "2X"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Lowriders",
-      "value": "2X"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Sumo (Remix) (Featured Series)",
+      "name": "Community Combat Series",
       "value": "2X"
     }
   ],
   "loginRewards": [],
   "specialRewards": [
     {
-      "action": "Win two Stunt Races",
+      "action": "Complete five FIB Files",
       "reward": "GTA$100,000"
     },
     {
-      "action": "Complete Contact Missions (through Dec 2)",
-      "reward": "2X GTA$ & RP (4X for GTA+ Members)"
+      "action": "Complete Operation Paper Trail",
+      "reward": "3X GTA$ & RP"
     },
     {
-      "action": "Complete Freemode Challenges",
-      "reward": "4X GTA$ & RP"
+      "action": "Complete Money Laundering Missions",
+      "reward": "3X GTA$ & RP"
+    },
+    {
+      "action": "Complete any FIB Files",
+      "reward": "2X GTA$ & RP"
     }
   ],
   "discounts": {
@@ -84,82 +68,86 @@
     "seventy": [],
     "sixty": [],
     "fifty": [],
-    "forty": [],
+    "forty": [
+      "Garment Factory"
+    ],
     "thirty": [
-      "Canis Castigator",
-      "Declasse Hotring Sabre",
-      "Declasse Impaler LX",
-      "Declasse Tahoma Coupe",
-      "Dewbauchee Vagner",
-      "Karin Vivanite",
-      "MTL Wastelander",
-      "Obey I-Wagen",
-      "Obey Tailgater S",
-      "Übermacht Rebla GTS"
+      "Albany V-STR",
+      "Benefactor Turreted Limo",
+      "BF Surfer Custom",
+      "Coil Raiden",
+      "Declasse Yosemite 1500",
+      "Grotti Stinger GT",
+      "Ocelot Penetrator",
+      "Progen Itali GTB",
+      "Übermacht Cypher",
+      "Vulcar Warrener HKR"
     ]
   },
   "gunVan": [
-    "Stun Gun",
-    "Up-n-Atomizer",
-    "Molotovs",
-    "Sticky Bombs",
+    "Compact EMP Launcher",
+    "Compact Rifle",
+    "MG",
+    "Machete",
     "Proximity Mines",
+    "Sticky Bombs",
+    "Molotovs",
     "Baseball Bat (FREE)",
     "Knife (FREE)",
-    "Tactical SMG (40% OFF)",
-    "Combat Shotgun (40% OFF for GTA+ Members)",
-    "Armor (80% OFF for GTA+ Members)"
+    "Tactical SMG (30% OFF)",
+    "El Strickler (30% OFF for GTA+ Members)",
+    "Body Armor (80% OFF for GTA+ Members)"
   ],
   "rotatingContent": {
-    "fibPriorityFile": "The Brute Force File",
+    "fibPriorityFile": "The Black Box File",
     "kortzCenterPrimaryTargets": [
-      "In Excess of Success",
-      "What are Melons?",
-      "Breathless"
+      "Teckels",
+      "A Cast of Characters",
+      "Mi O Melee"
     ]
   },
   "salvageYard": [
     {
-      "robbery": "The Gangbanger Robbery",
-      "name": "Canis Seminole Frontier",
+      "robbery": "The McTony Robbery",
+      "name": "Albany Hermes",
       "type": "Top Tier"
     },
     {
-      "robbery": "The McTony Robbery",
-      "name": "Karin Hotring Everon",
+      "robbery": "The Podium Robbery",
+      "name": "Benefactor Stirling GT",
       "type": "Standard Tier"
     },
     {
-      "robbery": "The Cargo Ship Robbery",
-      "name": "Grotti Stinger TT",
+      "robbery": "The Gangbanger Robbery",
+      "name": "Lampadati Corsita",
       "type": "Low Tier"
     }
   ],
   "simeonVehicles": [
-    "Declasse Hotring Sabre",
-    "Karin Vivanite",
-    "Obey Tailgater S",
-    "Declasse Tahoma Coupe",
-    "Canis Castigator"
+    "Vulcar Warrener HKR",
+    "Grotti Stinger GT",
+    "Declasse Yosemite 1500",
+    "Albany V-STR",
+    "Ocelot Penetrator"
   ],
   "luxuryAutos": [
-    "Declasse Tampa GT",
-    "Pfister Astrale"
+    "Pfister X-treme",
+    "Pegassi Horus"
   ],
   "lsCarMeet": {
-    "prizeRide": "Western Powersurge",
-    "prizeRideRequirement": "Place Top 4 in the LS Car Meet Series for two days in a row",
+    "prizeRide": "Vapid Clique Wagon",
+    "prizeRideRequirement": "Place Top 3 in the LS Car Meet Series for four days in a row",
     "testTrack": [
-      "Übermacht Rebla GTS",
-      "Declasse Impaler LX",
-      "Obey I-Wagen"
+      "Übermacht Cypher",
+      "Coil Raiden",
+      "Progen Itali GTB"
     ],
-    "hsw": "Weeny Issi Rally"
+    "hsw": "Karin S95"
   },
   "timeTrials": {
-    "regular": "Calafia Way",
-    "hsw": "Sandy Shores to La Puerta",
-    "premium": "Down the Drain"
+    "regular": "Raton Canyon",
+    "hsw": "Terminal to Chiliad Mountain State Wilderness",
+    "premium": "Art to Art"
   },
   "gtaPlus": {
     "duration": "November 5 - December 9, 2026",
