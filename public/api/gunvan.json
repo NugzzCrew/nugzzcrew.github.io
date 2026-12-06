@@ -1,8 +1,8 @@
 {
-  "locationId": 3,
-  "zone": "Gun Van Location #3",
-  "description": "Merle Abrahams' house, Sandy Shores",
-  "mapPath": "map_3.jpg",
+  "locationId": 29,
+  "zone": "Gun Van Location #29",
+  "description": "Hearty Taco, Mirror Park",
+  "mapPath": "map_29.jpg",
   "inventory": [
     "Combat Shotgun: -10 %",
     "Precision Rifle: -10 %",
@@ -19,6 +19,6 @@
     "Heavy Armor: -10 %",
     "Super Heavy Armor: -10 %"
   ],
-  "updatedAt": "2026-12-05T15:53:39.297Z",
+  "updatedAt": "2026-12-06T15:55:29.734Z",
   "source": "gtamap.net"
 }
