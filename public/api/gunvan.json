@@ -1,8 +1,8 @@
 {
-  "locationId": 17,
-  "zone": "Gun Van Location #17",
-  "description": "Terminal (southwest corner)",
-  "mapPath": "map_17.jpg",
+  "locationId": 8,
+  "zone": "Gun Van Location #8",
+  "description": "Next to Ortega's Trailer, Zancudo River",
+  "mapPath": "map_8.jpg",
   "inventory": [
     "Combat Shotgun: -10 %",
     "Precision Rifle: -10 %",
@@ -19,6 +19,6 @@
     "Heavy Armor: -10 %",
     "Super Heavy Armor: -10 %"
   ],
-  "updatedAt": "2026-12-07T20:07:31.782Z",
+  "updatedAt": "2026-12-08T18:58:42.588Z",
   "source": "gtamap.net"
 }
