@@ -1,8 +1,8 @@
 {
-  "locationId": 8,
-  "zone": "Gun Van Location #8",
-  "description": "Next to Ortega's Trailer, Zancudo River",
-  "mapPath": "map_8.jpg",
+  "locationId": 23,
+  "zone": "Gun Van Location #23",
+  "description": "Parking garage south of Oriental Theater, Downtown Vinewood",
+  "mapPath": "map_23.jpg",
   "inventory": [
     "Combat Shotgun: -10 %",
     "Precision Rifle: -10 %",
@@ -19,6 +19,6 @@
     "Heavy Armor: -10 %",
     "Super Heavy Armor: -10 %"
   ],
-  "updatedAt": "2026-12-08T18:58:42.588Z",
+  "updatedAt": "2026-12-09T21:34:58.242Z",
   "source": "gtamap.net"
 }
