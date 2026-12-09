@@ -1,65 +1,76 @@
 {
-  "eventTitle": "Holiday Season Kickoff",
-  "weekEnding": "December 9, 2026",
-  "eventDates": "December 3–9, 2026",
-  "fibFile": "The Black Box File",
+  "eventTitle": "Aviation Week",
+  "weekEnding": "December 16, 2026",
+  "eventDates": "December 10–16, 2026",
+  "fibFile": "The Brute Force File",
   "primaryTargets": [
-    "Teckels",
-    "A Cast of Characters",
-    "Mi O Melee"
+    "Trust",
+    "Brother Brother",
+    "The Girl With the Pearl Necklace"
   ],
-  "weeklyChallenge": "Complete five FIB Files to get GTA$100,000",
-  "podium": "Grotti Itali GTO",
-  "prizeRide": "Vapid Clique Wagon",
-  "prizeRideRequirement": "Place Top 3 in the LS Car Meet Series for four days in a row",
+  "weeklyChallenge": "Complete one Project Overthrow Mission to get GTA$100,000",
+  "podium": "Lampadati Tigon",
+  "prizeRide": "Truffade Z-Type",
+  "prizeRideRequirement": "Place Top 5 in the LS Car Meet Series",
   "weeklyRewards": [
-    "Complete five FIB Files to receive GTA$100,000",
-    "3X GTA$ & RP on Operation Paper Trail and Money Laundering Missions",
-    "2X GTA$ & RP on all FIB Files"
+    "Complete one Project Overthrow Mission to receive GTA$100,000",
+    "4X GTA$ & RP on Junk Energy Skydives",
+    "3X GTA$ & RP on Project Overthrow",
+    "2X GTA$ & RP on Air Freight Cargo Sell Missions"
   ],
   "bonuses": [
     {
-      "category": "3X GTA$ & RP",
-      "name": "Operation Paper Trail",
-      "value": "3X"
+      "category": "4X GTA$ & RP",
+      "name": "Junk Energy Skydives",
+      "value": "4X"
     },
     {
       "category": "3X GTA$ & RP",
-      "name": "Money Laundering Missions",
+      "name": "Project Overthrow",
       "value": "3X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "All FIB Files",
+      "name": "Air Freight Cargo Sell Missions",
       "value": "2X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "Hunting Pack (Remix) (Featured Series)",
+      "name": "LSA Operations",
       "value": "2X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "Community Combat Series",
+      "name": "Flight School Lessons",
+      "value": "2X"
+    },
+    {
+      "category": "2X GTA$ & RP",
+      "name": "Stockpile",
+      "value": "2X"
+    },
+    {
+      "category": "2X GTA$ & RP",
+      "name": "Community Race Series",
       "value": "2X"
     }
   ],
   "loginRewards": [],
   "specialRewards": [
     {
-      "action": "Complete five FIB Files",
+      "action": "Complete one Project Overthrow Mission",
       "reward": "GTA$100,000"
     },
     {
-      "action": "Complete Operation Paper Trail",
+      "action": "Complete Junk Energy Skydives",
+      "reward": "4X GTA$ & RP"
+    },
+    {
+      "action": "Complete Project Overthrow",
       "reward": "3X GTA$ & RP"
     },
     {
-      "action": "Complete Money Laundering Missions",
-      "reward": "3X GTA$ & RP"
-    },
-    {
-      "action": "Complete any FIB Files",
+      "action": "Complete Air Freight Cargo Sell Missions",
       "reward": "2X GTA$ & RP"
     }
   ],
@@ -69,85 +80,81 @@
     "sixty": [],
     "fifty": [],
     "forty": [
-      "Garment Factory"
+      "Mammoth Avenger including Upgrades and Modifications"
     ],
     "thirty": [
-      "Albany V-STR",
-      "Benefactor Turreted Limo",
-      "BF Surfer Custom",
-      "Coil Raiden",
-      "Declasse Yosemite 1500",
-      "Grotti Stinger GT",
-      "Ocelot Penetrator",
-      "Progen Itali GTB",
-      "Übermacht Cypher",
-      "Vulcar Warrener HKR"
+      "Bravado Gauntlet Hellfire",
+      "Coil Brawler",
+      "Dinka RT3000",
+      "Fathom FR36",
+      "Lampadati Casco",
+      "Lampadati Cinquemila",
+      "Vapid GB200",
+      "Zirconium Journey II"
     ]
   },
   "gunVan": [
-    "Compact EMP Launcher",
-    "Compact Rifle",
-    "MG",
-    "Machete",
-    "Proximity Mines",
-    "Sticky Bombs",
-    "Molotovs",
-    "Baseball Bat (FREE)",
-    "Knife (FREE)",
-    "Tactical SMG (30% OFF)",
-    "El Strickler (30% OFF for GTA+ Members)",
-    "Body Armor (80% OFF for GTA+ Members)"
+    "Battle Rifle (30% OFF)",
+    "Battle Rifle (FREE for GTA+ Members)",
+    "Combat Shotgun (FREE for GTA+ Members)",
+    "Railgun (FREE for GTA+ Members)",
+    "RPG (FREE for GTA+ Members)",
+    "Micro SMG (FREE for GTA+ Members)",
+    "Nightstick (FREE for GTA+ Members)",
+    "Tear Gas (FREE for GTA+ Members)",
+    "Molotovs (FREE for GTA+ Members)",
+    "Proximity Mines (FREE for GTA+ Members)"
   ],
   "rotatingContent": {
-    "fibPriorityFile": "The Black Box File",
+    "fibPriorityFile": "The Brute Force File",
     "kortzCenterPrimaryTargets": [
-      "Teckels",
-      "A Cast of Characters",
-      "Mi O Melee"
+      "Trust",
+      "Brother Brother",
+      "The Girl With the Pearl Necklace"
     ]
   },
   "salvageYard": [
     {
-      "robbery": "The McTony Robbery",
-      "name": "Albany Hermes",
+      "robbery": "The Gangbanger Robbery",
+      "name": "Albany Brigham",
       "type": "Top Tier"
     },
     {
-      "robbery": "The Podium Robbery",
-      "name": "Benefactor Stirling GT",
+      "robbery": "The Cargo Ship Robbery",
+      "name": "Bravado Gauntlet Hellfire",
       "type": "Standard Tier"
     },
     {
-      "robbery": "The Gangbanger Robbery",
-      "name": "Lampadati Corsita",
+      "robbery": "The Duggan Robbery",
+      "name": "Vysser Neo",
       "type": "Low Tier"
     }
   ],
   "simeonVehicles": [
-    "Vulcar Warrener HKR",
-    "Grotti Stinger GT",
-    "Declasse Yosemite 1500",
-    "Albany V-STR",
-    "Ocelot Penetrator"
+    "Zirconium Journey II",
+    "Fathom FR36",
+    "Vapid GB200",
+    "Dinka RT3000",
+    "Lampadati Casco"
   ],
   "luxuryAutos": [
-    "Pfister X-treme",
-    "Pegassi Horus"
+    "Karin Woodlander",
+    "Progen Luiva"
   ],
   "lsCarMeet": {
-    "prizeRide": "Vapid Clique Wagon",
-    "prizeRideRequirement": "Place Top 3 in the LS Car Meet Series for four days in a row",
+    "prizeRide": "Truffade Z-Type",
+    "prizeRideRequirement": "Place Top 5 in the LS Car Meet Series",
     "testTrack": [
-      "Übermacht Cypher",
-      "Coil Raiden",
-      "Progen Itali GTB"
+      "Bravado Gauntlet Hellfire",
+      "Lampadati Cinquemila",
+      "Coil Brawler"
     ],
-    "hsw": "Karin S95"
+    "hsw": "Benefactor Stirling GT"
   },
   "timeTrials": {
-    "regular": "Raton Canyon",
-    "hsw": "Terminal to Chiliad Mountain State Wilderness",
-    "premium": "Art to Art"
+    "regular": "Down Chiliad",
+    "hsw": "Pacific Bluffs to Mount Gordo",
+    "premium": "Cutting Coroners"
   },
   "gtaPlus": {
     "duration": "November 5 - December 9, 2026",
