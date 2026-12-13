@@ -157,36 +157,36 @@
     "premium": "Cutting Coroners"
   },
   "gtaPlus": {
-    "duration": "November 5 - December 9, 2026",
+    "duration": "December 10, 2026 - January 13, 2027",
     "freeVehicles": [
-      "Grotti Itali RSX",
-      "White Prismatic Pearl Chameleon Paint",
-      "White Prismatic Pearl Chameleon Wheel Paint"
+      "Benefactor LRC GT with Terroil livery (limited-time)",
+      "Karin Kuruma (Armored) (Winter Windfall bonus vehicle)",
+      "Turquoise/Red Flip Chameleon Paint",
+      "Turquoise/Red Flip Chameleon Wheel Paint",
+      "Anodized Blue Pearl Chameleon Wheel Paint"
     ],
     "clothing": [
-      "Pop Art Revere Collar",
-      "Sod Off Painting for your Mansion",
-      "Blagueurs Baseball Bat & Snakeskin Knife Weapon Finishes at the Gun Van"
+      "Blue Camo Yeti Bomber Zipped & Blue Camo Yeti Cuffed Sweats",
+      "The Red-Nosed Costume",
+      "The Nutcracker Costume"
     ],
     "bonuses": [
-      "2X GTA$ & RP on Contact Missions (4X between November 12 and December 2)",
-      "2X GTA$ & RP on Import/Export Sell Missions",
-      "2X Speed on Staff Sourced Special Cargo"
+      "4X GTA$ & RP on Freemode Challenges and Events",
+      "3X GTA$ & RP on Payphone Hits",
+      "2X GTA$ & RP on Security Contracts"
     ],
     "discounts": [
-      "75% OFF Body Armor and Ammo (including Mk II Ammo, stacks with Gun Van discounts)",
-      "60% OFF Warehouses and Vehicle Warehouses"
+      "50% OFF Agency Properties, Upgrades, and Modifications"
     ],
     "vinewoodShowroom": [
-      "Bravado Banshee GTS",
-      "Declasse Scramjet",
-      "Declasse Vigero ZX with E99 livery",
-      "Grotti Stinger TT with Knuckleduster Sport livery",
-      "Obey 10F",
-      "Pegassi Ignus Pursuit",
-      "Pegassi Tezeract",
-      "Pegassi Weaponized Ignus",
-      "Pegassi Zentorno with Rockstar Motorsport livery"
+      "Bravado Buffalo EVX",
+      "HVY Nightshark",
+      "Imponte Deluxo",
+      "Ocelot Ardent",
+      "Pegassi Oppressor",
+      "Pegassi Toreador",
+      "Übermacht Sentinel XS4",
+      "Vapid Caracara 4x4"
     ],
     "persistent": [
       "FREE Taxi services with shorter cooldowns",
@@ -200,13 +200,14 @@
       "15% extra bonus GTA$ for any Shark Card"
     ],
     "vinewoodClub": [
-      "Showroom: A rotating selection of premium vehicles with an extra 20% discount",
+      "Showroom: A rotating selection of premium vehicles with a special discount",
       "Garage: Unique garage in Downtown Los Santos with 100 personal vehicle slots and its own Vehicle Workshop",
       "Hangar Storage: Own the McKenzie Field Hangar to get 20 additional Personal Aircraft storage slots at your LSIA or Fort Zancudo Smuggler Hangar (15 for non-Members)",
-      "Workshop: Discounted mods and no rank requirements",
-      "App: Collect your business earnings, buy ammo, request a Car Club vehicle, and purchase or claim Vinewood Car Club vehicles"
+      "Workshop: with discounted mods and no rank requirements",
+      "App: to collect your business earnings, buy ammo, request a Car Club vehicle, and purchase or claim Vinewood Car Club vehicles"
     ],
     "gamesLibrary": [
+      "NBA 2K27 Standard Edition (PS5 & Xbox Series X|S, until January 15) + NBA 2K27 GTA+ Bonus Pack (from December 17 until March 31)",
       "Grand Theft Auto V (PS5, Xbox Series X|S & PC)",
       "Red Dead Redemption (PlayStation, Xbox & PC)",
       "Grand Theft Auto Online (PS5 & Xbox Series X|S)",
@@ -217,6 +218,10 @@
       "L.A. Noire (PlayStation, Xbox & PC)",
       "GTA: Liberty City Stories (App Store, Google Play)",
       "GTA: Chinatown Wars (App Store, Google Play)"
+    ],
+    "extra": [
+      "Eclipse Towers Penthouse Suite 3 (Winter Windfall bonus property)",
+      "All Weapons and Throwables at the Gun Van"
     ]
   }
 }
