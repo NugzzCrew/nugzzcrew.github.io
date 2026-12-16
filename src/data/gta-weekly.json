@@ -1,77 +1,76 @@
 {
-  "eventTitle": "Aviation Week",
-  "weekEnding": "December 16, 2026",
-  "eventDates": "December 10–16, 2026",
-  "fibFile": "The Brute Force File",
+  "eventTitle": "Holiday Event",
+  "weekEnding": "January 6, 2027",
+  "eventDates": "December 17, 2026 – January 6, 2027",
+  "fibFile": "The Fine Art File (Dec 17–22) \u00b7 The Project Breakaway File (Dec 23–29) \u00b7 The Black Box File (Dec 30–Jan 6)",
   "primaryTargets": [
-    "Trust",
-    "Brother Brother",
-    "The Girl With the Pearl Necklace"
+    "Until Death, Gone To Seed, Chat on Fruit (Dec 17–22)",
+    "Hare Oneself Think, True Love, Pumpkin (Dec 23–29)",
+    "What are Melons?, Breathless, Twindifference (Dec 30–Jan 6)"
   ],
-  "weeklyChallenge": "Complete one Project Overthrow Mission to get GTA$100,000",
-  "podium": "Lampadati Tigon",
-  "prizeRide": "Truffade Z-Type",
-  "prizeRideRequirement": "Place Top 5 in the LS Car Meet Series",
+  "weeklyChallenge": "Dec 17–22: Win five Adversary Modes \u00b7 Dec 23–29: Win five Snowball Deathmatches \u00b7 Dec 30–Jan 6: Complete 10 Pizza Deliveries (GTA$200,000 each)",
+  "podium": "Nagasaki Shinobi",
+  "prizeRide": "Übermacht SC1",
+  "prizeRideRequirement": "Place Top 4 in the LS Car Meet Series for three days in a row",
   "weeklyRewards": [
-    "Complete one Project Overthrow Mission to receive GTA$100,000",
-    "4X GTA$ & RP on Junk Energy Skydives",
-    "3X GTA$ & RP on Project Overthrow",
-    "2X GTA$ & RP on Air Freight Cargo Sell Missions"
+    "Free Maibatsu MonstroCiti: claim from the Southern San Andreas Super Autos site through January 6",
+    "Log in for 20X Firework Rockets, full Snacks, Armor and Ammo, Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket & Champagne Pop Pants",
+    "Rockstar Mailing List subscribers: White Festive Reindeer Hat (delivered within 72 hours)",
+    "GTA$200,000 from each week's Weekly Challenge"
   ],
   "bonuses": [
     {
-      "category": "4X GTA$ & RP",
-      "name": "Junk Energy Skydives",
-      "value": "4X"
+      "category": "5X GTA$ & RP",
+      "name": "Pizza Deliveries",
+      "value": "5X"
     },
     {
       "category": "3X GTA$ & RP",
-      "name": "Project Overthrow",
+      "name": "Snowball Deathmatches",
+      "value": "3X"
+    },
+    {
+      "category": "3X GTA$ & RP",
+      "name": "Holiday Adversary Modes: Entourage (Festive Remix) & Beast vs. Slasher",
+      "value": "3X"
+    },
+    {
+      "category": "3X GTA$ & RP",
+      "name": "Community Series",
       "value": "3X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "Air Freight Cargo Sell Missions",
+      "name": "Cocaine Sell Missions",
       "value": "2X"
     },
     {
       "category": "2X GTA$ & RP",
-      "name": "LSA Operations",
-      "value": "2X"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Flight School Lessons",
-      "value": "2X"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Stockpile",
-      "value": "2X"
-    },
-    {
-      "category": "2X GTA$ & RP",
-      "name": "Community Race Series",
-      "value": "2X"
+      "name": "Street Dealers (2X GTA$ only)",
+      "value": "2X GTA$"
     }
   ],
-  "loginRewards": [],
+  "loginRewards": [
+    "20X Firework Rockets, full Snacks, Armor and Ammo",
+    "Brown Festive Reindeer Hat, Silver Reindeer Pendant, Champagne Pop Fitted Jacket & Champagne Pop Pants",
+    "White Festive Reindeer Hat (Rockstar Mailing List subscribers)"
+  ],
   "specialRewards": [
     {
-      "action": "Complete one Project Overthrow Mission",
-      "reward": "GTA$100,000"
+      "action": "Claim from Southern San Andreas Super Autos (through Jan 6)",
+      "reward": "Free Maibatsu MonstroCiti"
     },
     {
-      "action": "Complete Junk Energy Skydives",
-      "reward": "4X GTA$ & RP"
+      "action": "Win five Adversary Modes (Dec 17–22)",
+      "reward": "GTA$200,000"
     },
     {
-      "action": "Complete Project Overthrow",
-      "reward": "3X GTA$ & RP"
+      "action": "Win five Snowball Deathmatches (Dec 23–29)",
+      "reward": "GTA$200,000"
     },
     {
-      "action": "Complete Air Freight Cargo Sell Missions",
-      "reward": "2X GTA$ & RP"
+      "action": "Complete 10 Pizza Deliveries (Dec 30–Jan 6)",
+      "reward": "GTA$200,000"
     }
   ],
   "discounts": {
@@ -80,81 +79,121 @@
     "sixty": [],
     "fifty": [],
     "forty": [
-      "Mammoth Avenger including Upgrades and Modifications"
+      "HSW Upgrades"
     ],
     "thirty": [
-      "Bravado Gauntlet Hellfire",
-      "Coil Brawler",
-      "Dinka RT3000",
-      "Fathom FR36",
-      "Lampadati Casco",
-      "Lampadati Cinquemila",
-      "Vapid GB200",
-      "Zirconium Journey II"
+      "BF Dune FAV",
+      "Classique Broadway",
+      "Declasse Drift Yosemite",
+      "Declasse Tulip M-100",
+      "Grotti Turismo Classic",
+      "HVY Nightshark",
+      "Invetero Coquette D1",
+      "Maxwell Vagrant",
+      "Ocelot Ardent",
+      "Pegassi Tempesta",
+      "Pfister Neon",
+      "Schyster Deviant",
+      "Übermacht Revolter",
+      "Vapid Trophy Truck",
+      "Vapid Winky"
     ]
   },
   "gunVan": [
-    "Battle Rifle (30% OFF)",
-    "Battle Rifle (FREE for GTA+ Members)",
-    "Combat Shotgun (FREE for GTA+ Members)",
+    "Candy Cane (FREE)",
+    "Snowball Launcher (FREE)",
+    "Firework Launcher (FREE)",
+    "Widowmaker (50% OFF)",
+    "Widowmaker (FREE for GTA+ Members)",
+    "El Strickler (FREE for GTA+ Members)",
+    "Stun Gun (FREE for GTA+ Members)",
     "Railgun (FREE for GTA+ Members)",
-    "RPG (FREE for GTA+ Members)",
-    "Micro SMG (FREE for GTA+ Members)",
-    "Nightstick (FREE for GTA+ Members)",
-    "Tear Gas (FREE for GTA+ Members)",
+    "Unholy Hellbringer (FREE for GTA+ Members)",
+    "Up-n-Atomizer (FREE for GTA+ Members)",
+    "Sticky Bombs (FREE for GTA+ Members)",
     "Molotovs (FREE for GTA+ Members)",
-    "Proximity Mines (FREE for GTA+ Members)"
+    "Tear Gas (FREE for GTA+ Members)"
   ],
   "rotatingContent": {
-    "fibPriorityFile": "The Brute Force File",
+    "fibPriorityFile": "The Fine Art File (Dec 17–22) \u00b7 The Project Breakaway File (Dec 23–29) \u00b7 The Black Box File (Dec 30–Jan 6)",
     "kortzCenterPrimaryTargets": [
-      "Trust",
-      "Brother Brother",
-      "The Girl With the Pearl Necklace"
+      "Until Death / Gone To Seed / Chat on Fruit (Dec 17–22)",
+      "Hare Oneself Think / True Love / Pumpkin (Dec 23–29)",
+      "What are Melons? / Breathless / Twindifference (Dec 30–Jan 6)"
     ]
   },
   "salvageYard": [
     {
-      "robbery": "The Gangbanger Robbery",
-      "name": "Albany Brigham",
+      "robbery": "Dec 17–22: The Cargo Ship Robbery",
+      "name": "Överflöd Autarch (claimable, LS Pounders plate)",
       "type": "Top Tier"
     },
     {
-      "robbery": "The Cargo Ship Robbery",
-      "name": "Bravado Gauntlet Hellfire",
+      "robbery": "Dec 17–22: The McTony Robbery",
+      "name": "Benefactor Stirling GT",
       "type": "Standard Tier"
     },
     {
-      "robbery": "The Duggan Robbery",
-      "name": "Vysser Neo",
+      "robbery": "Dec 17–22: The Podium Robbery",
+      "name": "Pegassi Torero",
+      "type": "Low Tier"
+    },
+    {
+      "robbery": "Dec 23–29: The Podium Robbery",
+      "name": "Vapid Clique (claimable, Liberty City plate)",
+      "type": "Top Tier"
+    },
+    {
+      "robbery": "Dec 23–29: The Duggan Robbery",
+      "name": "Karin Hotring Everon",
+      "type": "Standard Tier"
+    },
+    {
+      "robbery": "Dec 23–29: The Gangbanger Robbery",
+      "name": "Grotti Cheetah Classic",
+      "type": "Low Tier"
+    },
+    {
+      "robbery": "Dec 30–Jan 6: The Gangbanger Robbery",
+      "name": "Pfister Comet Safari (claimable)",
+      "type": "Top Tier"
+    },
+    {
+      "robbery": "Dec 30–Jan 6: The Cargo Ship Robbery",
+      "name": "Annis ZR350",
+      "type": "Standard Tier"
+    },
+    {
+      "robbery": "Dec 30–Jan 6: The McTony Robbery",
+      "name": "Pegassi Zorrusso",
       "type": "Low Tier"
     }
   ],
   "simeonVehicles": [
-    "Zirconium Journey II",
-    "Fathom FR36",
-    "Vapid GB200",
-    "Dinka RT3000",
-    "Lampadati Casco"
+    "HVY Nightshark (It's a Wrap livery)",
+    "BF Dune FAV (Candy Cane livery)",
+    "Ocelot Ardent (Blue Tartan livery)",
+    "Übermacht Revolter (Blue Tartan livery)",
+    "Maxwell Vagrant"
   ],
   "luxuryAutos": [
-    "Karin Woodlander",
-    "Progen Luiva"
+    "Annis Hardy",
+    "Benefactor LRC GT"
   ],
   "lsCarMeet": {
-    "prizeRide": "Truffade Z-Type",
-    "prizeRideRequirement": "Place Top 5 in the LS Car Meet Series",
+    "prizeRide": "Übermacht SC1",
+    "prizeRideRequirement": "Place Top 4 in the LS Car Meet Series for three days in a row",
     "testTrack": [
-      "Bravado Gauntlet Hellfire",
-      "Lampadati Cinquemila",
-      "Coil Brawler"
+      "Pegassi Tempesta",
+      "Pfister Neon",
+      "Schyster Deviant"
     ],
-    "hsw": "Benefactor Stirling GT"
+    "hsw": "Penaud La Coureuse"
   },
   "timeTrials": {
-    "regular": "Down Chiliad",
-    "hsw": "Pacific Bluffs to Mount Gordo",
-    "premium": "Cutting Coroners"
+    "regular": "Elysian Island (Dec 17–22) \u00b7 Galileo Park (Dec 23–29) \u00b7 Stab City (Dec 30–Jan 6)",
+    "hsw": "North Chumash to Palomino Highlands (Dec 17–22) \u00b7 East Vinewood to Vespucci Beach (Dec 23–29) \u00b7 Del Perro Beach to Murietta Heights (Dec 30–Jan 6)",
+    "premium": "Crossing Paths (Dec 17–22) \u00b7 Business Trip (Dec 23–29) \u00b7 A Sign of Things to Come (Dec 30–Jan 6)"
   },
   "gtaPlus": {
     "duration": "December 10, 2026 - January 13, 2027",
