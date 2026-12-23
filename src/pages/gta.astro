@@ -145,6 +145,28 @@ const unlockShots = fs.existsSync(unlockDir)
       )
     }
 
+    {
+      gtaData.holidayWeaponFinishes && (
+        <section id="holiday-finishes" class="jump space-y-6">
+          <div class="flex items-center gap-3">
+            <i data-lucide="gift" class="w-6 h-6 text-gold"></i>
+            <h2 class="text-2xl font-black italic uppercase text-white tracking-tight">
+              Holiday Weapon Finishes
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            {gtaData.holidayWeaponFinishes.map((item) => (
+              <div class="nugzz-card-xmas tilt-card p-5 rounded-2xl border border-red-900/40 bg-zinc-950/60">
+                <p class="text-[10px] text-red-400 font-black uppercase tracking-wider mb-1">How to unlock</p>
+                <p class="text-white font-bold text-sm uppercase leading-snug">{item.action}</p>
+                <p class="text-gold font-black text-xs uppercase mt-2 tracking-tight">{item.reward}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
     <div id="multipliers" class="jump flex flex-wrap justify-center gap-3">
       {
         gtaData.bonuses?.map((bonus) => (
@@ -515,42 +537,35 @@ const unlockShots = fs.existsSync(unlockDir)
                 </p>
 
                 <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                  {gtaData.discounts.free.map((item) => (
-                    <li class="border-b border-white/10 pb-1">{item}</li>
-                  ))}
+                  {gtaData.discounts.free.map((item) => <li>• {item}</li>)}
                 </ul>
               </div>
             )
           }
 
           {
-            gtaData.discounts?.seventy &&
-              gtaData.discounts.seventy.length > 0 && (
-                <div>
-                  <p class="text-red-500 font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
-                    70% OFF
-                  </p>
+            gtaData.discounts?.seventy && gtaData.discounts.seventy.length > 0 && (
+              <div>
+                <p class="text-gold font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
+                  70% OFF
+                </p>
 
-                  <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                    {gtaData.discounts.seventy.map((item) => (
-                      <li class="border-b border-white/10 pb-1">{item}</li>
-                    ))}
-                  </ul>
-                </div>
-              )
+                <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
+                  {gtaData.discounts.seventy.map((item) => <li>• {item}</li>)}
+                </ul>
+              </div>
+            )
           }
 
           {
             gtaData.discounts?.sixty && gtaData.discounts.sixty.length > 0 && (
               <div>
-                <p class="text-orange-500 font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
+                <p class="text-gold font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
                   60% OFF
                 </p>
 
                 <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                  {gtaData.discounts.sixty.map((item) => (
-                    <li class="border-b border-white/10 pb-1">{item}</li>
-                  ))}
+                  {gtaData.discounts.sixty.map((item) => <li>• {item}</li>)}
                 </ul>
               </div>
             )
@@ -559,14 +574,12 @@ const unlockShots = fs.existsSync(unlockDir)
           {
             gtaData.discounts?.fifty && gtaData.discounts.fifty.length > 0 && (
               <div>
-                <p class="text-gold font-black text-lg mb-4 italic drop-shadow-md">
+                <p class="text-gold font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
                   50% OFF
                 </p>
 
                 <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                  {gtaData.discounts.fifty.map((item) => (
-                    <li class="border-b border-white/10 pb-1">{item}</li>
-                  ))}
+                  {gtaData.discounts.fifty.map((item) => <li>• {item}</li>)}
                 </ul>
               </div>
             )
@@ -580,270 +593,198 @@ const unlockShots = fs.existsSync(unlockDir)
                 </p>
 
                 <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                  {gtaData.discounts.forty.map((item) => (
-                    <li class="border-b border-white/10 pb-1">{item}</li>
-                  ))}
+                  {gtaData.discounts.forty.map((item) => <li>• {item}</li>)}
                 </ul>
               </div>
             )
           }
 
           {
-            gtaData.discounts?.thirty &&
-              gtaData.discounts.thirty.length > 0 && (
-                <div>
-                  <p class="text-gold font-black text-lg mb-4 italic drop-shadow-md">
-                    30% OFF
-                  </p>
+            gtaData.discounts?.thirty && gtaData.discounts.thirty.length > 0 && (
+              <div>
+                <p class="text-gold font-black text-lg mb-4 italic tracking-tight drop-shadow-md">
+                  30% OFF
+                </p>
 
-                  <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
-                    {gtaData.discounts.thirty.map((item) => (
-                      <li class="border-b border-white/10 pb-1">{item}</li>
-                    ))}
-                  </ul>
-                </div>
-              )
+                <ul class="text-white text-[11px] font-bold space-y-2 uppercase tracking-tighter">
+                  {gtaData.discounts.thirty.map((item) => <li>• {item}</li>)}
+                </ul>
+              </div>
+            )
           }
         </div>
 
-        <div
-          id="gunvan"
-          class="jump lg:col-span-3 lg:border-l lg:border-zinc-700/60 lg:pl-8"
-        >
-          <div>
-            <span
-              class="text-[9px] text-gold font-black uppercase tracking-wider block mb-1"
-            >
-              Mobile Black Market
-            </span>
-            <h3 class="text-white font-header text-lg uppercase tracking-tight">
-              Gun Van Inventory
+        <div class="lg:col-span-3">
+          <div class="tilt-card bg-zinc-900/60 p-6 rounded-2xl border border-zinc-700/50 space-y-4">
+            <h3 class="text-gold font-black uppercase italic text-lg tracking-tight">
+              Gun Van
             </h3>
-          </div>
 
-          <div class="mt-3 space-y-1.5">
-            {
-              (gtaData.gunVan || gtaData.gunvan)?.map((item) => (
-                <div class="bg-black/50 border border-zinc-700/50 px-3 py-1.5 rounded-lg text-[11px] font-mono font-bold text-zinc-300">
-                  • {item}
-                </div>
-              ))
-            }
+            <ul class="text-white text-[11px] font-bold space-y-1.5 uppercase tracking-tight">
+              {(gtaData.gunVan || []).map((item) => <li>• {item}</li>)}
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section
-      id="gtaplus"
-      class="jump relative rounded-[2.5rem] overflow-hidden bg-black/60 backdrop-blur-xl border border-gold/40 shadow-2xl"
-    >
-      <div class="bg-zinc-900/60 p-8 border-b border-gold/20">
-        <div
-          class="flex flex-col md:flex-row justify-between items-center gap-4"
+    {
+      gtaPlus && (
+        <section
+          id="gta-plus"
+          class="jump bg-gradient-to-br from-zinc-900/80 via-black/80 to-zinc-900/80 backdrop-blur-xl rounded-[2.5rem] p-8 md:p-12 border border-gold/40 border-t-4 border-t-gold shadow-2xl space-y-10"
         >
-          <div>
-            <h2
-              class="text-4xl md:text-5xl font-black italic uppercase tracking-tighter text-white drop-shadow-md"
-            >
-              GTA+
-              <span class="text-gold"> Rewards </span>
-            </h2>
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-gold/20 pb-6">
+            <div>
+              <h2 class="text-3xl md:text-4xl font-black italic uppercase tracking-tighter text-white drop-shadow-md">
+                GTA+
+                <span class="text-gold">Monthly Benefits</span>
+              </h2>
 
-            <p
-              class="text-gold font-bold uppercase tracking-widest text-[10px] mt-1 italic"
-            >
-              {gtaPlus?.duration}
-            </p>
-          </div>
-
-          <div
-            class="bg-gold text-black px-6 py-2 rounded-full font-black uppercase text-xs shadow-lg"
-          >
-            Premium Member Benefits
-          </div>
-        </div>
-      </div>
-
-      <div class="p-8 md:p-12 space-y-12">
-        <div class="grid md:grid-cols-2 gap-8">
-          <div class="space-y-4">
-            <p
-              class="text-gold font-black uppercase tracking-widest text-[10px] drop-shadow-sm flex items-center gap-2"
-            >
-              <i data-lucide="car" class="w-4 h-4"></i>
-              Free Vehicles, Liveries & Paints
-            </p>
-
-            <div class="grid grid-cols-1 gap-2">
-              {
-                gtaPlus?.freeVehicles?.map((v) => (
-                  <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-white text-xs font-bold uppercase">
-                    • {v}
-                  </div>
-                ))
-              }
+              <p class="text-gold font-bold uppercase tracking-widest text-[10px] mt-1 italic">
+                {gtaPlus.duration}
+              </p>
             </div>
           </div>
 
-          <div class="space-y-4">
-            <p
-              class="text-gold font-black uppercase tracking-widest text-[10px] drop-shadow-sm flex items-center gap-2"
-            >
-              <i data-lucide="shirt" class="w-4 h-4"></i>
-              Free Clothing
-            </p>
-
-            <div class="grid grid-cols-1 gap-2">
-              {
-                gtaPlus?.clothing?.map((c) => (
-                  <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-white text-xs font-bold uppercase">
-                    • {c}
-                  </div>
-                ))
-              }
-            </div>
-          </div>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-8">
-          <div class="space-y-4">
-            <p
-              class="text-gold font-black uppercase tracking-widest text-[10px] drop-shadow-sm flex items-center gap-2"
-            >
-              <i data-lucide="trending-up" class="w-4 h-4"></i>
-              GTA+ Bonuses
-            </p>
-
-            <div class="grid grid-cols-1 gap-2">
-              {
-                gtaPlus?.bonuses?.map((b) => (
-                  <div class="tilt-card bg-gold/10 p-4 rounded-xl border border-gold/30 text-white text-xs font-bold uppercase tracking-tight">
-                    {b}
-                  </div>
-                ))
-              }
-            </div>
-          </div>
-
-          <div class="space-y-4">
-            <p
-              class="text-gold font-black uppercase tracking-widest text-[10px] drop-shadow-sm flex items-center gap-2"
-            >
-              <i data-lucide="badge-percent" class="w-4 h-4"></i>
-              GTA+ Discounts
-            </p>
-
-            <div class="grid grid-cols-1 gap-2">
-              {
-                gtaPlus?.discounts?.map((d) => (
-                  <div class="tilt-card bg-gold/90 p-3 rounded-xl text-black font-black text-sm uppercase text-center">
-                    {d}
-                  </div>
-                ))
-              }
-            </div>
-          </div>
-        </div>
-
-        <div
-          class="bg-zinc-900/60 p-6 rounded-2xl border border-zinc-700/50 shadow-lg"
-        >
-          <p
-            class="text-gold font-black uppercase tracking-widest text-[10px] mb-4 text-center drop-shadow-sm"
-          >
-            Vinewood Club Showroom — 20% OFF
-          </p>
-
-          <div
-            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-2"
-          >
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {
-              gtaPlus?.vinewoodShowroom?.map((car) => (
-                <div class="text-white text-[10px] font-bold uppercase border-b border-white/10 pb-2">
-                  • {car}
+              gtaPlus.freeVehicles && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Free Vehicles
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.freeVehicles.map((v) => <li>• {v}</li>)}
+                  </ul>
                 </div>
-              ))
+              )
+            }
+
+            {
+              gtaPlus.clothing && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Clothing & More
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.clothing.map((c) => <li>• {c}</li>)}
+                  </ul>
+                </div>
+              )
+            }
+
+            {
+              gtaPlus.bonuses && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Bonuses
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.bonuses.map((b) => <li>• {b}</li>)}
+                  </ul>
+                </div>
+              )
+            }
+
+            {
+              gtaPlus.discounts && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Discounts
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.discounts.map((d) => <li>• {d}</li>)}
+                  </ul>
+                </div>
+              )
+            }
+
+            {
+              gtaPlus.vinewoodShowroom && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Vinewood Showroom
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.vinewoodShowroom.map((v) => <li>• {v}</li>)}
+                  </ul>
+                </div>
+              )
+            }
+
+            {
+              gtaPlus.extra && (
+                <div class="tilt-card bg-black/60 border border-gold/30 p-6 rounded-2xl">
+                  <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                    Extra
+                  </p>
+                  <ul class="text-zinc-200 text-xs font-bold space-y-1.5 uppercase">
+                    {gtaPlus.extra.map((e) => <li>• {e}</li>)}
+                  </ul>
+                </div>
+              )
             }
           </div>
-        </div>
 
-        <div
-          class="grid md:grid-cols-2 gap-12 pt-8 border-t border-zinc-700/60"
-        >
-          <div class="space-y-6">
-            <h3
-              class="text-xl font-black italic uppercase text-gold tracking-tighter drop-shadow-md"
-            >
-              Member Persistent Perks
-            </h3>
-
-            <div class="grid grid-cols-1 gap-y-3">
-              {
-                gtaPlus?.persistent?.map((perk) => (
-                  <div class="flex items-start gap-3 text-zinc-300 bg-black/30 p-3 rounded-lg border border-white/5">
-                    <i
-                      data-lucide="check-circle"
-                      class="w-4 h-4 text-gold shrink-0 mt-0.5"
-                    />
-
-                    <span class="text-[10px] font-bold uppercase leading-tight">
-                      {perk}
-                    </span>
-                  </div>
-                ))
-              }
-            </div>
-          </div>
-
-          <div class="space-y-6">
-            <h3
-              class="text-xl font-black italic uppercase text-gold tracking-tighter drop-shadow-md"
-            >
-              Vinewood Club Access
-            </h3>
-
-            <div class="grid grid-cols-1 gap-y-4">
-              {
-                gtaPlus?.vinewoodClub?.map((benefit) => (
-                  <div class="tilt-card bg-white/5 p-4 rounded-xl border border-white/10 flex gap-3 items-center">
-                    <i data-lucide="key" class="w-4 h-4 text-gold shrink-0" />
-
-                    <p class="text-white text-[10px] font-bold uppercase leading-tight">
-                      {benefit}
-                    </p>
-                  </div>
-                ))
-              }
-            </div>
-          </div>
-        </div>
-
-        {
-          gtaPlus?.gamesLibrary && (
-            <div class="pt-8 border-t border-zinc-700/60 space-y-4">
-              <h3 class="text-xl font-black italic uppercase text-gold tracking-tighter drop-shadow-md flex items-center gap-2">
-                <i data-lucide="gamepad-2" class="w-5 h-5" />
-                GTA+ Games Library
-              </h3>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {gtaPlus.gamesLibrary.map((game) => (
-                  <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-zinc-300 text-xs font-bold uppercase flex items-center gap-3">
-                    <i
-                      data-lucide="download"
-                      class="w-4 h-4 text-zinc-500 shrink-0"
-                    />
-
-                    {game}
-                  </div>
-                ))}
+          {
+            gtaPlus.persistent && (
+              <div>
+                <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                  Persistent Benefits
+                </p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                  {gtaPlus.persistent.map((p) => (
+                    <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-zinc-300 text-xs font-bold uppercase">
+                      {p}
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
-          )
-        }
-      </div>
-    </section>
+            )
+          }
+
+          {
+            gtaPlus.vinewoodClub && (
+              <div>
+                <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                  Vinewood Club
+                </p>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  {gtaPlus.vinewoodClub.map((c) => (
+                    <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-zinc-300 text-xs font-bold uppercase">
+                      {c}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+
+          {
+            gtaPlus.gamesLibrary && (
+              <div>
+                <p class="text-gold font-black uppercase text-xs tracking-wider mb-3">
+                  Games Library
+                </p>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  {gtaPlus.gamesLibrary.map((game) => (
+                    <div class="tilt-card bg-zinc-900/60 p-4 rounded-xl border border-zinc-700/50 text-zinc-300 text-xs font-bold uppercase flex items-center gap-3">
+                      <i
+                        data-lucide="download"
+                        class="w-4 h-4 text-zinc-500 shrink-0"
+                      />
+
+                      {game}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+        </section>
+      )
+    }
 
     <div
       id="unlock-lightbox"

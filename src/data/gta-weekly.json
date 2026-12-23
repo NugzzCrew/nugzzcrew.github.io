@@ -2,13 +2,13 @@
   "eventTitle": "Holiday Event",
   "weekEnding": "January 6, 2027",
   "eventDates": "December 17, 2026 – January 6, 2027",
-  "fibFile": "The Fine Art File (Dec 17–22) \u00b7 The Project Breakaway File (Dec 23–29) \u00b7 The Black Box File (Dec 30–Jan 6)",
+  "fibFile": "The Fine Art File (Dec 17–22) · The Project Breakaway File (Dec 23–29) · The Black Box File (Dec 30–Jan 6)",
   "primaryTargets": [
     "Until Death, Gone To Seed, Chat on Fruit (Dec 17–22)",
     "Hare Oneself Think, True Love, Pumpkin (Dec 23–29)",
     "What are Melons?, Breathless, Twindifference (Dec 30–Jan 6)"
   ],
-  "weeklyChallenge": "Dec 17–22: Win five Adversary Modes \u00b7 Dec 23–29: Win five Snowball Deathmatches \u00b7 Dec 30–Jan 6: Complete 10 Pizza Deliveries (GTA$200,000 each)",
+  "weeklyChallenge": "Dec 17–22: Win five Adversary Modes · Dec 23–29: Win five Snowball Deathmatches · Dec 30–Jan 6: Complete 10 Pizza Deliveries (GTA$200,000 each)",
   "podium": "Nagasaki Shinobi",
   "prizeRide": "Übermacht SC1",
   "prizeRideRequirement": "Place Top 4 in the LS Car Meet Series for three days in a row",
@@ -73,6 +73,24 @@
       "reward": "GTA$200,000"
     }
   ],
+  "holidayWeaponFinishes": [
+    {
+      "action": "Complete Entourage (Festive Remix) once",
+      "reward": "Snowman Finish for the Combat Pistol"
+    },
+    {
+      "action": "Win five matches of Entourage (Festive Remix)",
+      "reward": "Skull Santa Finish for the Special Carbine"
+    },
+    {
+      "action": "Win Entourage (Festive Remix) as Santa",
+      "reward": "Santa’s Helper Finish for the Heavy Sniper"
+    },
+    {
+      "action": "Win any two Adversary Modes this week",
+      "reward": "Completes the Weekly Challenge + GTA$100,000"
+    }
+  ],
   "discounts": {
     "free": [],
     "seventy": [],
@@ -115,7 +133,7 @@
     "Tear Gas (FREE for GTA+ Members)"
   ],
   "rotatingContent": {
-    "fibPriorityFile": "The Fine Art File (Dec 17–22) \u00b7 The Project Breakaway File (Dec 23–29) \u00b7 The Black Box File (Dec 30–Jan 6)",
+    "fibPriorityFile": "The Fine Art File (Dec 17–22) · The Project Breakaway File (Dec 23–29) · The Black Box File (Dec 30–Jan 6)",
     "kortzCenterPrimaryTargets": [
       "Until Death / Gone To Seed / Chat on Fruit (Dec 17–22)",
       "Hare Oneself Think / True Love / Pumpkin (Dec 23–29)",
@@ -191,9 +209,9 @@
     "hsw": "Penaud La Coureuse"
   },
   "timeTrials": {
-    "regular": "Elysian Island (Dec 17–22) \u00b7 Galileo Park (Dec 23–29) \u00b7 Stab City (Dec 30–Jan 6)",
-    "hsw": "North Chumash to Palomino Highlands (Dec 17–22) \u00b7 East Vinewood to Vespucci Beach (Dec 23–29) \u00b7 Del Perro Beach to Murietta Heights (Dec 30–Jan 6)",
-    "premium": "Crossing Paths (Dec 17–22) \u00b7 Business Trip (Dec 23–29) \u00b7 A Sign of Things to Come (Dec 30–Jan 6)"
+    "regular": "Elysian Island (Dec 17–22) · Galileo Park (Dec 23–29) · Stab City (Dec 30–Jan 6)",
+    "hsw": "North Chumash to Palomino Highlands (Dec 17–22) · East Vinewood to Vespucci Beach (Dec 23–29) · Del Perro Beach to Murietta Heights (Dec 30–Jan 6)",
+    "premium": "Crossing Paths (Dec 17–22) · Business Trip (Dec 23–29) · A Sign of Things to Come (Dec 30–Jan 6)"
   },
   "gtaPlus": {
     "duration": "December 10, 2026 - January 13, 2027",

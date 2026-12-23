@@ -548,3 +548,17 @@ body {
     height: 10rem;
   }
 }
+
+/* ========== Holiday / Xmas themed cards (keeps Nugzz gold core) ========== */
+.nugzz-card-xmas {
+  background-color: rgb(24 24 27 / 0.55);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(127 29 29 / 0.45);
+  border-top: 4px solid #b91c1c;
+  border-radius: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.nugzz-card-xmas:hover {
+  border-color: rgb(212 175 55 / 0.7);
+  box-shadow: 0 0 28px -8px rgba(185, 28, 28, 0.45);
+}
