@@ -428,6 +428,19 @@ const vehicleSets = [
 
 <script is:inline define:vars={{ colors, unselectedSecondary, allUnselected, wheelCategories, lightColors, tireDesignMap, vehicles, rimPaths }}>
   const driftVehicles = ["Chavos V6", "Cheburek", "Cypher", "Dominator FX", "Dominator GT", "Drift Tampa", "Drift Yosemite", "Euros", "Fr36", "Futo", "Futo Gtx", "Gauntlet Hellfire", "Hardy", "Jester Classic", "Jester RR", "Keitora", "Nebula", "Remus", "RT 3000", "Sentinel Classic Widebody", "Sentinel XS", "Vorschlaghammer", "Zr350"];
+  const motorcycleDisplays = ["Akuma","Apocolypse Deathbike","Avarus","Bagger","Bati 801","Bati 801Rr","Bf400","Carbon RS","Chimera","Cliffhanger","Daemon","Daemon2","Defiler","Diablous","Diablous Custom","Double-T","Enduro","Esskey","Faggio","Faggio Mod","Faggio Sport","Fcr 1000","Fcr 1000 Custom","Futureshock Deathbike","Gargoyle","Hakuchou","Hakuchou Drag","Hexer","Innovation","Lectro","Manchez","Manchez Scout","Manchez Scout C","Nemesis","Nightblade","Nightmare Deathbike","Oppressor","Oppressor MK 2","Pcj","Pizzaboy","Powersurge","Ratbike","Reever","Rrocket","Ruffian","Sanchez","Sanchez Livery","Sanctus","Shinobi","Shotaro","Sovereign","Stryder","Thrust","Vader","Vindicator","Vortex","Wolfsbane","Zombie Bobber","Zombie Chopper"];
+  function isMotorcycle(name) { return motorcycleDisplays.some(m => m.toLowerCase() === (name||"").toLowerCase()); }
+  function filterWheelCategories() {
+    const sel = document.getElementById("wheelCategory");
+    if (!sel) return;
+    const current = sel.value;
+    const isBike = selectedVehicle && !selectedVehicle.isSet && isMotorcycle(selectedVehicle.display);
+    const cats = Object.keys(wheelCategories);
+    const allowed = isBike ? ["Bike"] : cats.filter(c => c !== "Bike");
+    sel.innerHTML = '<option value="">-- Select --</option>' + allowed.map(c => `<option value="${c}">${c}</option>`).join("");
+    if (allowed.includes(current)) sel.value = current;
+    else sel.value = "";
+  }
 
   function checkDriftOption(displayName) {
     const wrapper = document.getElementById("driftWrapper");
@@ -1175,6 +1188,7 @@ Livery: ${get("livery") || "None"}`;
     document.getElementById("vehicleSearch").value = v.display;
     document.getElementById("vehicleSelectedLabel").textContent = `Selected: ${v.display}`;
     checkDriftOption(v.display);
+    filterWheelCategories();
     const img = document.getElementById("vehiclePreviewImg");
     const wrap = document.getElementById("vehiclePreviewWrap");
     if (v.file) {
@@ -1188,6 +1202,7 @@ Livery: ${get("livery") || "None"}`;
 
   function clearVehicle() {
     selectedVehicle = null;
+    filterWheelCategories();
     document.getElementById("vehicle").value = "";
     document.getElementById("vehicleSelectedLabel").textContent = "";
     document.getElementById("vehiclePreviewWrap").classList.add("hidden");
