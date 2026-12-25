@@ -619,8 +619,9 @@ const vehicleSets = [
       full.src = "";
       const folderMap = {"Bennys Bespoke": "bennysbespoke", "Bennys Originals": "bennysoriginals", "High End": "highend"};
       const folder = folderMap[cat] || cat.toLowerCase().replace(/ /g, "");
-      const styles = wheelCategories[cat] || [];
-      const tiles = styles.filter(s => s !== "Stock").map(s => {
+      let styles = wheelCategories[cat] || [];
+      styles = styles.map(s => typeof s === "object" && s ? s.name : s).filter(s => s && s !== "Stock");
+      const tiles = styles.map(s => {
         const filename = cat.replace(/ /g, "_") + "_" + s.replace(/ /g, "_") + ".webp";
         return `<img src="/images/wheels/${folder}/${filename}" alt="${s}" data-style="${s}" class="w-full aspect-square object-contain bg-zinc-900 rounded cursor-pointer hover:ring-1 hover:ring-gold transition-all" title="${s}" />`;
       });
@@ -706,8 +707,8 @@ const vehicleSets = [
       });
     }
     if (!styles.length) styles = wheelCategories[cat] || [];
-    // Normalize: Bike entries are objects {name, model, custom}, others are strings
-    styles = styles.map(s => typeof s === "object" ? s.name : s);
+    // Normalize objects to name strings
+    styles = styles.map(s => (s && typeof s === "object" && s.name) ? s.name : String(s || ""));
     sel.innerHTML = '<option value="">-- Select --</option>' + styles.map((s) => `<option value="${s}">${s}</option>`).join("");
     populateTiresForCategory(cat);
     const ctWrap = document.getElementById("customTireWrap");
