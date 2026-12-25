@@ -9,7 +9,16 @@ const allUnselected = colors.filter(
   (c) => c.primary === "unselected" || c.secondary === "unselected" || c.pearl === "unselected" || c.rim === "unselected"
 );
 
-const wheelCategories = rimData.categories;
+const wheelCategories = {};
+const bikeEntries = {};
+for (const [cat, list] of Object.entries(rimData.categories)) {
+  if (cat === "Bike") {
+    wheelCategories[cat] = list.map(e => e.name);
+    list.forEach(e => { bikeEntries[e.name] = e; });
+  } else {
+    wheelCategories[cat] = list;
+  }
+}
 const rimPaths = rimData.paths;
 
 const lightColors = [
@@ -426,7 +435,7 @@ const vehicleSets = [
   </div>
 </MainLayout>
 
-<script is:inline define:vars={{ colors, unselectedSecondary, allUnselected, wheelCategories, lightColors, tireDesignMap, vehicles, rimPaths }}>
+<script is:inline define:vars={{ colors, unselectedSecondary, allUnselected, wheelCategories, bikeEntries, lightColors, tireDesignMap, vehicles, rimPaths }}>
   const driftVehicles = ["Chavos V6", "Cheburek", "Cypher", "Dominator FX", "Dominator GT", "Drift Tampa", "Drift Yosemite", "Euros", "Fr36", "Futo", "Futo Gtx", "Gauntlet Hellfire", "Hardy", "Jester Classic", "Jester RR", "Keitora", "Nebula", "Remus", "RT 3000", "Sentinel Classic Widebody", "Sentinel XS", "Vorschlaghammer", "Zr350"];
   const motorcycleDisplays = ["Akuma","Apocolypse Deathbike","Avarus","Bagger","Bati 801","Bati 801Rr","Bf400","Carbon RS","Chimera","Cliffhanger","Daemon","Daemon2","Defiler","Diablous","Diablous Custom","Double-T","Enduro","Esskey","Faggio","Faggio Mod","Faggio Sport","Fcr 1000","Fcr 1000 Custom","Futureshock Deathbike","Gargoyle","Hakuchou","Hakuchou Drag","Hexer","Innovation","Lectro","Manchez","Manchez Scout","Manchez Scout C","Nemesis","Nightblade","Nightmare Deathbike","Oppressor","Oppressor MK 2","Pcj","Pizzaboy","Powersurge","Ratbike","Reever","Rrocket","Ruffian","Sanchez","Sanchez Livery","Sanctus","Shinobi","Shotaro","Sovereign","Stryder","Thrust","Vader","Vindicator","Vortex","Wolfsbane","Zombie Bobber","Zombie Chopper"];
   function isMotorcycle(name) { return motorcycleDisplays.some(m => m.toLowerCase() === (name||"").toLowerCase()); }
@@ -632,8 +641,7 @@ const vehicleSets = [
       full.src = "";
       const folderMap = {"Bennys Bespoke": "bennysbespoke", "Bennys Originals": "bennysoriginals", "High End": "highend"};
       const folder = folderMap[cat] || cat.toLowerCase().replace(/ /g, "");
-      let styles = wheelCategories[cat] || [];
-      styles = styles.map(s => typeof s === "object" && s ? s.name : s).filter(s => s && s !== "Stock");
+      let styles = (wheelCategories[cat] || []).filter(s => s && s !== "Stock");
       const tiles = styles.map(s => {
         const filename = cat.replace(/ /g, "_") + "_" + s.replace(/ /g, "_") + ".webp";
         return `<img src="/images/wheels/${folder}/${filename}" alt="${s}" data-style="${s}" class="w-full aspect-square object-contain bg-zinc-900 rounded cursor-pointer hover:ring-1 hover:ring-gold transition-all" title="${s}" />`;
@@ -657,8 +665,7 @@ const vehicleSets = [
     const folder = folderMap[cat] || cat.toLowerCase().replace(/ /g, "");
     let filename = "";
     if (cat === "Bike") {
-      const entries = wheelCategories["Bike"] || [];
-      const entry = entries.find(e => e.name === style);
+      const entry = bikeEntries[style];
       const useCustom = document.getElementById("customTire")?.checked && entry?.custom;
       const model = useCustom ? entry.custom : (entry?.model || style);
       filename = model + ".webp";
@@ -720,8 +727,6 @@ const vehicleSets = [
       });
     }
     if (!styles.length) styles = wheelCategories[cat] || [];
-    // Normalize objects to name strings
-    styles = styles.map(s => (s && typeof s === "object" && s.name) ? s.name : String(s || ""));
     sel.innerHTML = '<option value="">-- Select --</option>' + styles.map((s) => `<option value="${s}">${s}</option>`).join("");
     populateTiresForCategory(cat);
     const ctWrap = document.getElementById("customTireWrap");
