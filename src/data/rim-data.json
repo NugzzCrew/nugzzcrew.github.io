@@ -90,42 +90,426 @@
       "Triplex Striped"
     ],
     "Bike": [
-      "Stock",
-      "Big Spokes",
-      "Bobber",
-      "Bobsta",
-      "Cartwheel",
-      "Celtic",
-      "Double Five",
-      "Eidolon",
-      "Enigma",
-      "Futura",
-      "Holy Spoke",
-      "Hotplate",
-      "Ice Shield",
-      "Jagged Spokes",
-      "Loops",
-      "Morning Star",
-      "Old Skool Triple",
-      "Overlord",
-      "Quarter Mile King",
-      "Racer",
-      "Razer",
-      "Romper Racing",
-      "Shuriken",
-      "Simple Six",
-      "Snowflake",
-      "Solidus",
-      "Speedway",
-      "Stilleto",
-      "Street Special",
-      "Track Star",
-      "Trident",
-      "Triple Threat",
-      "Twisted",
-      "Warp Drive",
-      "Webs",
-      "Wires"
+      {
+        "index": 44,
+        "model": "wheel_bkf_32",
+        "name": "Big Spokes",
+        "custom": "wheel_bkf_32w"
+      },
+      {
+        "index": 67,
+        "model": "wheel2_bkf_32",
+        "name": "Big Spokes (Chrome)",
+        "custom": "wheel2_bkf_32w"
+      },
+      {
+        "index": 9,
+        "model": "wheel_bkf_10",
+        "name": "Bobber",
+        "custom": "wheel_bkf_10w"
+      },
+      {
+        "index": 32,
+        "model": "wheel2_bkf_10",
+        "name": "Bobber (Chrome)",
+        "custom": "wheel2_bkf_10w"
+      },
+      {
+        "index": 22,
+        "model": "wheel_bkf_23",
+        "name": "Bobsta",
+        "custom": "wheel_bkf_23w"
+      },
+      {
+        "index": 45,
+        "model": "wheel2_bkf_23",
+        "name": "Bobsta (Chrome)",
+        "custom": "wheel2_bkf_23w"
+      },
+      {
+        "index": 7,
+        "model": "wheel_bkf_08",
+        "name": "Cartwheel",
+        "custom": "wheel_bkf_08w"
+      },
+      {
+        "index": 30,
+        "model": "wheel2_bkf_08",
+        "name": "Cartwheel (Chrome)",
+        "custom": "wheel2_bkf_08w"
+      },
+      {
+        "index": 1,
+        "model": "wheel_bkf_02",
+        "name": "Celtic",
+        "custom": "wheel_bkf_02w"
+      },
+      {
+        "index": 24,
+        "model": "wheel2_bkf_02",
+        "name": "Celtic (Chrome)",
+        "custom": "wheel2_bkf_02w"
+      },
+      {
+        "index": 13,
+        "model": "wheel_bkf_14",
+        "name": "Double Five",
+        "custom": "wheel_bkf_14w"
+      },
+      {
+        "index": 36,
+        "model": "wheel2_bkf_14",
+        "name": "Double Five (Chrome)",
+        "custom": "wheel2_bkf_14w"
+      },
+      {
+        "index": 17,
+        "model": "wheel_bkf_18",
+        "name": "Eidolon",
+        "custom": "wheel_bkf_18w"
+      },
+      {
+        "index": 40,
+        "model": "wheel2_bkf_18",
+        "name": "Eidolon (Chrome)",
+        "custom": "wheel2_bkf_18w"
+      },
+      {
+        "index": 12,
+        "model": "wheel_bkf_13",
+        "name": "Enigma",
+        "custom": "wheel_bkf_13w"
+      },
+      {
+        "index": 35,
+        "model": "wheel2_bkf_13",
+        "name": "Enigma (Chrome)",
+        "custom": "wheel2_bkf_13w"
+      },
+      {
+        "index": 3,
+        "model": "wheel_bkf_04",
+        "name": "Futura",
+        "custom": "wheel_bkf_04w"
+      },
+      {
+        "index": 26,
+        "model": "wheel2_bkf_04",
+        "name": "Futura (Chrome)",
+        "custom": "wheel2_bkf_04w"
+      },
+      {
+        "index": 2,
+        "model": "wheel_bkf_03",
+        "name": "Holy Spoke",
+        "custom": "wheel_bkf_03w"
+      },
+      {
+        "index": 25,
+        "model": "wheel2_bkf_03",
+        "name": "Holy Spoke (Chrome)",
+        "custom": "wheel2_bkf_03w"
+      },
+      {
+        "index": 15,
+        "model": "wheel_bkf_16",
+        "name": "Hotplate",
+        "custom": "wheel_bkf_16w"
+      },
+      {
+        "index": 38,
+        "model": "wheel2_bkf_16",
+        "name": "Hotplate (Chrome)",
+        "custom": "wheel2_bkf_16w"
+      },
+      {
+        "index": 18,
+        "model": "wheel_bkf_19",
+        "name": "Ice Shield",
+        "custom": "wheel_bkf_19w"
+      },
+      {
+        "index": 41,
+        "model": "wheel2_bkf_19",
+        "name": "Ice Shield (Chrome)",
+        "custom": "wheel2_bkf_19w"
+      },
+      {
+        "index": 19,
+        "model": "wheel_bkf_20",
+        "name": "Jagged Spokes",
+        "custom": "wheel_bkf_20w"
+      },
+      {
+        "index": 42,
+        "model": "wheel2_bkf_20",
+        "name": "Jagged Spokes (Chrome)",
+        "custom": "wheel2_bkf_20w"
+      },
+      {
+        "index": 35,
+        "model": "wheel_bkf_36",
+        "name": "Loops",
+        "custom": "wheel_bkf_36w"
+      },
+      {
+        "index": 58,
+        "model": "wheel2_bkf_36",
+        "name": "Loops (Chrome)",
+        "custom": "wheel2_bkf_36w"
+      },
+      {
+        "index": 5,
+        "model": "wheel_bkf_06",
+        "name": "Morning Star",
+        "custom": "wheel_bkf_06w"
+      },
+      {
+        "index": 28,
+        "model": "wheel2_bkf_06",
+        "name": "Morning Star (Chrome)",
+        "custom": "wheel2_bkf_06w"
+      },
+      {
+        "index": 10,
+        "model": "wheel_bkf_11",
+        "name": "Old Skool Triple",
+        "custom": "wheel_bkf_11w"
+      },
+      {
+        "index": 33,
+        "model": "wheel2_bkf_11",
+        "name": "Old Skool Triple (Chrome)",
+        "custom": "wheel2_bkf_11w"
+      },
+      {
+        "index": 20,
+        "model": "wheel_bkf_21",
+        "name": "Overlord",
+        "custom": "wheel_bkf_21w"
+      },
+      {
+        "index": 43,
+        "model": "wheel2_bkf_21",
+        "name": "Overlord (Chrome)",
+        "custom": "wheel2_bkf_21w"
+      },
+      {
+        "index": 11,
+        "model": "wheel_bkf_12",
+        "name": "Quarter Mile King",
+        "custom": "wheel_bkf_12w"
+      },
+      {
+        "index": 34,
+        "model": "wheel2_bkf_12",
+        "name": "Quarter Mile King (Chrome)",
+        "custom": "wheel2_bkf_12w"
+      },
+      {
+        "index": 6,
+        "model": "wheel_bkf_07",
+        "name": "Racer",
+        "custom": "wheel_bkf_07w"
+      },
+      {
+        "index": 29,
+        "model": "wheel2_bkf_07",
+        "name": "Racer (Chrome)",
+        "custom": "wheel2_bkf_07w"
+      },
+      {
+        "index": 16,
+        "model": "wheel_bkf_17",
+        "name": "Razer",
+        "custom": "wheel_bkf_17w"
+      },
+      {
+        "index": 39,
+        "model": "wheel2_bkf_17",
+        "name": "Razer (Chrome)",
+        "custom": "wheel2_bkf_17w"
+      },
+      {
+        "index": 21,
+        "model": "wheel_bkf_22",
+        "name": "Romper Racing",
+        "custom": "wheel_bkf_22w"
+      },
+      {
+        "index": 44,
+        "model": "wheel2_bkf_22",
+        "name": "Romper Racing (Chrome)",
+        "custom": "wheel2_bkf_22w"
+      },
+      {
+        "index": 23,
+        "model": "wheel_bkf_24",
+        "name": "Shuriken",
+        "custom": "wheel_bkf_24w"
+      },
+      {
+        "index": 46,
+        "model": "wheel2_bkf_24",
+        "name": "Shuriken (Chrome)",
+        "custom": "wheel2_bkf_24w"
+      },
+      {
+        "index": 14,
+        "model": "wheel_bkf_15",
+        "name": "Simple Six",
+        "custom": "wheel_bkf_15w"
+      },
+      {
+        "index": 37,
+        "model": "wheel2_bkf_15",
+        "name": "Simple Six (Chrome)",
+        "custom": "wheel2_bkf_15w"
+      },
+      {
+        "index": 4,
+        "model": "wheel_bkf_05",
+        "name": "Snowflake",
+        "custom": "wheel_bkf_05w"
+      },
+      {
+        "index": 27,
+        "model": "wheel2_bkf_05",
+        "name": "Snowflake (Chrome)",
+        "custom": "wheel2_bkf_05w"
+      },
+      {
+        "index": 8,
+        "model": "wheel_bkf_09",
+        "name": "Solidus",
+        "custom": "wheel_bkf_09w"
+      },
+      {
+        "index": 31,
+        "model": "wheel2_bkf_09",
+        "name": "Solidus (Chrome)",
+        "custom": "wheel2_bkf_09w"
+      },
+      {
+        "index": 0,
+        "model": "wheel_bkf_01",
+        "name": "Speedway",
+        "custom": "wheel_bkf_01w"
+      },
+      {
+        "index": 23,
+        "model": "wheel2_bkf_01",
+        "name": "Speedway (Chrome)",
+        "custom": "wheel2_bkf_01w"
+      },
+      {
+        "index": 34,
+        "model": "wheel_bkf_35",
+        "name": "Stilleto",
+        "custom": "wheel_bkf_35w"
+      },
+      {
+        "index": 57,
+        "model": "wheel2_bkf_35",
+        "name": "Stilleto (Chrome)",
+        "custom": "wheel2_bkf_35w"
+      },
+      {
+        "index": 26,
+        "model": "wheel_bkf_27",
+        "name": "Street Special",
+        "custom": "wheel_bkf_27w"
+      },
+      {
+        "index": 49,
+        "model": "wheel2_bkf_27",
+        "name": "Street Special (Chrome)",
+        "custom": "wheel2_bkf_27w"
+      },
+      {
+        "index": 25,
+        "model": "wheel_bkf_26",
+        "name": "Track Star",
+        "custom": "wheel_bkf_26w"
+      },
+      {
+        "index": 48,
+        "model": "wheel2_bkf_26",
+        "name": "Track Star (Chrome)",
+        "custom": "wheel2_bkf_26w"
+      },
+      {
+        "index": 27,
+        "model": "wheel_bkf_28",
+        "name": "Trident",
+        "custom": "wheel_bkf_28w"
+      },
+      {
+        "index": 50,
+        "model": "wheel2_bkf_28",
+        "name": "Trident (Chrome)",
+        "custom": "wheel2_bkf_28w"
+      },
+      {
+        "index": 28,
+        "model": "wheel_bkf_29",
+        "name": "Triple Threat",
+        "custom": "wheel_bkf_29w"
+      },
+      {
+        "index": 51,
+        "model": "wheel2_bkf_29",
+        "name": "Triple Threat (Chrome)",
+        "custom": "wheel2_bkf_29w"
+      },
+      {
+        "index": 29,
+        "model": "wheel_bkf_30",
+        "name": "Twisted",
+        "custom": "wheel_bkf_30w"
+      },
+      {
+        "index": 52,
+        "model": "wheel2_bkf_30",
+        "name": "Twisted (Chrome)",
+        "custom": "wheel2_bkf_30w"
+      },
+      {
+        "index": 30,
+        "model": "wheel_bkf_31",
+        "name": "Warp Drive",
+        "custom": "wheel_bkf_31w"
+      },
+      {
+        "index": 53,
+        "model": "wheel2_bkf_31",
+        "name": "Warp Drive (Chrome)",
+        "custom": "wheel2_bkf_31w"
+      },
+      {
+        "index": 31,
+        "model": "wheel_bkf_32",
+        "name": "Webs",
+        "custom": "wheel_bkf_32w"
+      },
+      {
+        "index": 54,
+        "model": "wheel2_bkf_32",
+        "name": "Webs (Chrome)",
+        "custom": "wheel2_bkf_32w"
+      },
+      {
+        "index": 8,
+        "model": "wheel_bkf_09",
+        "name": "Wires",
+        "custom": "wheel_bkf_09w"
+      },
+      {
+        "index": 31,
+        "model": "wheel2_bkf_09",
+        "name": "Wires (Chrome)",
+        "custom": "wheel2_bkf_09w"
+      }
     ],
     "Sport": [
       "Stock",
