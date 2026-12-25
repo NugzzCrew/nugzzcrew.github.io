@@ -6,7 +6,7 @@
   },
   {
     "file": "airbus/hero.webp",
-    "display": "Airbus",
+    "display": "Airport Bus",
     "value": "airbus"
   },
   {
@@ -31,7 +31,7 @@
   },
   {
     "file": "alkonost/hero.webp",
-    "display": "Alkonost",
+    "display": "RO-86 Alkonost",
     "value": "alkonost"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "file": "alphaz1/hero.webp",
-    "display": "Alphaz1",
+    "display": "Alpha-Z1",
     "value": "alphaz1"
   },
   {
@@ -56,17 +56,17 @@
   },
   {
     "file": "annihilator2/hero.webp",
-    "display": "Annihilator 2",
+    "display": "Annihilator Stealth",
     "value": "annihilator2"
   },
   {
     "file": "apc/hero.webp",
-    "display": "Apc",
+    "display": "APC",
     "value": "apc"
   },
   {
     "file": "arbitergt/hero.webp",
-    "display": "Arbitergt",
+    "display": "Arbiter GT",
     "value": "arbitergt"
   },
   {
@@ -76,17 +76,17 @@
   },
   {
     "file": "armytanker/hero.webp",
-    "display": "Armytanker",
+    "display": "Army Trailer",
     "value": "armytanker"
   },
   {
     "file": "armytrailer/hero.webp",
-    "display": "Armytrailer",
+    "display": "Army Trailer",
     "value": "armytrailer"
   },
   {
     "file": "armytrailer2/hero.webp",
-    "display": "Armytrailer 2",
+    "display": "Army Trailer",
     "value": "armytrailer2"
   },
   {
@@ -101,7 +101,7 @@
   },
   {
     "file": "asea2/hero.webp",
-    "display": "Asea 2",
+    "display": "Asea",
     "value": "asea2"
   },
   {
@@ -111,7 +111,7 @@
   },
   {
     "file": "asterope2/hero.webp",
-    "display": "Asterope 2",
+    "display": "Asterope GZ",
     "value": "asterope2"
   },
   {
@@ -126,7 +126,7 @@
   },
   {
     "file": "astron2/hero.webp",
-    "display": "Astron 2",
+    "display": "Astron Custom",
     "value": "astron2"
   },
   {
@@ -146,17 +146,17 @@
   },
   {
     "file": "avenger2/hero.webp",
-    "display": "Avenger 2",
+    "display": "Avenger",
     "value": "avenger2"
   },
   {
     "file": "avenger3/hero.webp",
-    "display": "Avenger 3",
+    "display": "Avenger",
     "value": "avenger3"
   },
   {
     "file": "avenger4/hero.webp",
-    "display": "Avenger 4",
+    "display": "Avenger",
     "value": "avenger4"
   },
   {
@@ -181,37 +181,37 @@
   },
   {
     "file": "baller2/hero.webp",
-    "display": "Baller 2",
+    "display": "Baller",
     "value": "baller2"
   },
   {
     "file": "baller3/hero.webp",
-    "display": "Baller 3",
+    "display": "Baller LE",
     "value": "baller3"
   },
   {
     "file": "baller4/hero.webp",
-    "display": "Baller 4",
+    "display": "Baller LE LWB",
     "value": "baller4"
   },
   {
     "file": "baller5/hero.webp",
-    "display": "Baller 5",
+    "display": "Baller LE (Armored)",
     "value": "baller5"
   },
   {
     "file": "baller6/hero.webp",
-    "display": "Baller 6",
+    "display": "Baller LE LWB (Armored)",
     "value": "baller6"
   },
   {
     "file": "baller7/hero.webp",
-    "display": "Baller 7",
+    "display": "Baller ST",
     "value": "baller7"
   },
   {
     "file": "baller8/hero.webp",
-    "display": "Baller 8",
+    "display": "Baller ST-D",
     "value": "baller8"
   },
   {
@@ -221,12 +221,12 @@
   },
   {
     "file": "banshee2/hero.webp",
-    "display": "Banshee 2",
+    "display": "Banshee 900R",
     "value": "banshee2"
   },
   {
     "file": "banshee3/hero.webp",
-    "display": "Banshee 3",
+    "display": "Banshee GTS",
     "value": "banshee3"
   },
   {
@@ -236,12 +236,12 @@
   },
   {
     "file": "barracks2/hero.webp",
-    "display": "Barracks 2",
+    "display": "Barracks Semi",
     "value": "barracks2"
   },
   {
     "file": "barracks3/hero.webp",
-    "display": "Barracks 3",
+    "display": "Barracks",
     "value": "barracks3"
   },
   {
@@ -251,12 +251,12 @@
   },
   {
     "file": "bati/hero.webp",
-    "display": "Bati",
+    "display": "Bati 801",
     "value": "bati"
   },
   {
     "file": "bati2/hero.webp",
-    "display": "Bati 2",
+    "display": "Bati 801RR",
     "value": "bati2"
   },
   {
@@ -266,7 +266,7 @@
   },
   {
     "file": "benson2/hero.webp",
-    "display": "Benson 2",
+    "display": "Benson (Cluckin' Bell)",
     "value": "benson2"
   },
   {
@@ -276,17 +276,17 @@
   },
   {
     "file": "bestiagts/hero.webp",
-    "display": "Bestiagts",
+    "display": "Bestia GTS",
     "value": "bestiagts"
   },
   {
     "file": "bf400/hero.webp",
-    "display": "Bf400",
+    "display": "BF400",
     "value": "bf400"
   },
   {
     "file": "bfinjection/hero.webp",
-    "display": "Bfinjection",
+    "display": "Injection",
     "value": "bfinjection"
   },
   {
@@ -306,17 +306,17 @@
   },
   {
     "file": "bison2/hero.webp",
-    "display": "Bison 2",
+    "display": "Bison",
     "value": "bison2"
   },
   {
     "file": "bison3/hero.webp",
-    "display": "Bison 3",
+    "display": "Bison",
     "value": "bison3"
   },
   {
     "file": "bjxl/hero.webp",
-    "display": "Bjxl",
+    "display": "BeeJay XL",
     "value": "bjxl"
   },
   {
@@ -331,37 +331,37 @@
   },
   {
     "file": "blazer2/hero.webp",
-    "display": "Blazer 2",
+    "display": "Blazer Lifeguard",
     "value": "blazer2"
   },
   {
     "file": "blazer3/hero.webp",
-    "display": "Blazer 3",
+    "display": "Hot Rod Blazer",
     "value": "blazer3"
   },
   {
     "file": "blazer4/hero.webp",
-    "display": "Blazer 4",
+    "display": "Street Blazer",
     "value": "blazer4"
   },
   {
     "file": "blazer5/hero.webp",
-    "display": "Blazer 5",
+    "display": "Blazer Aqua",
     "value": "blazer5"
   },
   {
     "file": "blimp/hero.webp",
-    "display": "Blimp",
+    "display": "Atomic Blimp",
     "value": "blimp"
   },
   {
     "file": "blimp2/hero.webp",
-    "display": "Blimp 2",
+    "display": "Xero Blimp",
     "value": "blimp2"
   },
   {
     "file": "blimp3/hero.webp",
-    "display": "Blimp 3",
+    "display": "Blimp",
     "value": "blimp3"
   },
   {
@@ -371,47 +371,47 @@
   },
   {
     "file": "blista2/hero.webp",
-    "display": "Blista 2",
+    "display": "Blista Compact",
     "value": "blista2"
   },
   {
     "file": "blista3/hero.webp",
-    "display": "Blista 3",
+    "display": "Go Go Monkey Blista",
     "value": "blista3"
   },
   {
     "file": "bmx/hero.webp",
-    "display": "Bmx",
+    "display": "BMX",
     "value": "bmx"
   },
   {
     "file": "boattrailer/hero.webp",
-    "display": "Boattrailer",
+    "display": "Boat Trailer",
     "value": "boattrailer"
   },
   {
     "file": "boattrailer2/hero.webp",
-    "display": "Boattrailer 2",
+    "display": "Boat Trailer",
     "value": "boattrailer2"
   },
   {
     "file": "boattrailer3/hero.webp",
-    "display": "Boattrailer 3",
+    "display": "Boat Trailer",
     "value": "boattrailer3"
   },
   {
     "file": "bobcatxl/hero.webp",
-    "display": "Bobcatxl",
+    "display": "Bobcat XL",
     "value": "bobcatxl"
   },
   {
     "file": "bodhi2/hero.webp",
-    "display": "Bodhi 2",
+    "display": "Bodhi",
     "value": "bodhi2"
   },
   {
     "file": "bombushka/hero.webp",
-    "display": "Bombushka",
+    "display": "RM-10 Bombushka",
     "value": "bombushka"
   },
   {
@@ -426,27 +426,27 @@
   },
   {
     "file": "boxville2/hero.webp",
-    "display": "Boxville 2",
+    "display": "Boxville",
     "value": "boxville2"
   },
   {
     "file": "boxville3/hero.webp",
-    "display": "Boxville 3",
+    "display": "Boxville",
     "value": "boxville3"
   },
   {
     "file": "boxville4/hero.webp",
-    "display": "Boxville 4",
+    "display": "Boxville",
     "value": "boxville4"
   },
   {
     "file": "boxville5/hero.webp",
-    "display": "Boxville 5",
+    "display": "Armored Boxville",
     "value": "boxville5"
   },
   {
     "file": "boxville6/hero.webp",
-    "display": "Boxville 6",
+    "display": "Boxville (LSDS)",
     "value": "boxville6"
   },
   {
@@ -461,7 +461,7 @@
   },
   {
     "file": "brickade2/hero.webp",
-    "display": "Brickade 2",
+    "display": "Brickade 6x6",
     "value": "brickade2"
   },
   {
@@ -471,17 +471,17 @@
   },
   {
     "file": "brioso/hero.webp",
-    "display": "Brioso",
+    "display": "Brioso R/A",
     "value": "brioso"
   },
   {
     "file": "brioso2/hero.webp",
-    "display": "Brioso 2",
+    "display": "Brioso 300",
     "value": "brioso2"
   },
   {
     "file": "brioso3/hero.webp",
-    "display": "Brioso 3",
+    "display": "Brioso 300 Widebody",
     "value": "brioso3"
   },
   {
@@ -491,47 +491,47 @@
   },
   {
     "file": "bruiser/hero.webp",
-    "display": "Bruiser",
+    "display": "Apocalypse Bruiser",
     "value": "bruiser"
   },
   {
     "file": "bruiser2/hero.webp",
-    "display": "Bruiser 2",
+    "display": "Future Shock Bruiser",
     "value": "bruiser2"
   },
   {
     "file": "bruiser3/hero.webp",
-    "display": "Bruiser 3",
+    "display": "Nightmare Bruiser",
     "value": "bruiser3"
   },
   {
     "file": "brutus/hero.webp",
-    "display": "Brutus",
+    "display": "Apocalypse Brutus",
     "value": "brutus"
   },
   {
     "file": "brutus2/hero.webp",
-    "display": "Brutus 2",
+    "display": "Future Shock Brutus",
     "value": "brutus2"
   },
   {
     "file": "brutus3/hero.webp",
-    "display": "Brutus 3",
+    "display": "Nightmare Brutus",
     "value": "brutus3"
   },
   {
     "file": "btype/hero.webp",
-    "display": "Btype",
+    "display": "Roosevelt",
     "value": "btype"
   },
   {
     "file": "btype2/hero.webp",
-    "display": "Btype 2",
+    "display": "Fr\u00e4nken Stange",
     "value": "btype2"
   },
   {
     "file": "btype3/hero.webp",
-    "display": "Btype 3",
+    "display": "Roosevelt Valor",
     "value": "btype3"
   },
   {
@@ -541,7 +541,7 @@
   },
   {
     "file": "buccaneer2/hero.webp",
-    "display": "Buccaneer 2",
+    "display": "Buccaneer Custom",
     "value": "buccaneer2"
   },
   {
@@ -551,27 +551,27 @@
   },
   {
     "file": "buffalo2/hero.webp",
-    "display": "Buffalo 2",
+    "display": "Buffalo S",
     "value": "buffalo2"
   },
   {
     "file": "buffalo3/hero.webp",
-    "display": "Buffalo 3",
+    "display": "Sprunk Buffalo",
     "value": "buffalo3"
   },
   {
     "file": "buffalo4/hero.webp",
-    "display": "Buffalo 4",
+    "display": "Buffalo STX",
     "value": "buffalo4"
   },
   {
     "file": "buffalo5/hero.webp",
-    "display": "Buffalo 5",
+    "display": "Buffalo EVX",
     "value": "buffalo5"
   },
   {
     "file": "bulldozer/hero.webp",
-    "display": "Bulldozer",
+    "display": "Dozer",
     "value": "bulldozer"
   },
   {
@@ -586,22 +586,22 @@
   },
   {
     "file": "burrito2/hero.webp",
-    "display": "Burrito 2",
+    "display": "Bugstars Burrito",
     "value": "burrito2"
   },
   {
     "file": "burrito3/hero.webp",
-    "display": "Burrito 3",
+    "display": "Burrito",
     "value": "burrito3"
   },
   {
     "file": "burrito4/hero.webp",
-    "display": "Burrito 4",
+    "display": "Burrito",
     "value": "burrito4"
   },
   {
     "file": "burrito5/hero.webp",
-    "display": "Burrito 5",
+    "display": "Burrito",
     "value": "burrito5"
   },
   {
@@ -611,17 +611,17 @@
   },
   {
     "file": "buzzard/hero.webp",
-    "display": "Buzzard",
+    "display": "Buzzard Attack Chopper",
     "value": "buzzard"
   },
   {
     "file": "buzzard2/hero.webp",
-    "display": "Buzzard 2",
+    "display": "Buzzard",
     "value": "buzzard2"
   },
   {
     "file": "cablecar/hero.webp",
-    "display": "Cablecar",
+    "display": "Cable Car",
     "value": "cablecar"
   },
   {
@@ -631,17 +631,17 @@
   },
   {
     "file": "caddy2/hero.webp",
-    "display": "Caddy 2",
+    "display": "Caddy",
     "value": "caddy2"
   },
   {
     "file": "caddy3/hero.webp",
-    "display": "Caddy 3",
+    "display": "Caddy",
     "value": "caddy3"
   },
   {
     "file": "calico/hero.webp",
-    "display": "Calico",
+    "display": "Calico GTF",
     "value": "calico"
   },
   {
@@ -656,12 +656,12 @@
   },
   {
     "file": "caracara2/hero.webp",
-    "display": "Caracara 2",
+    "display": "Caracara 4x4",
     "value": "caracara2"
   },
   {
     "file": "caracara3/hero.webp",
-    "display": "Caracara 3",
+    "display": "Caracara (Armored)",
     "value": "caracara3"
   },
   {
@@ -671,7 +671,7 @@
   },
   {
     "file": "carbonrs/hero.webp",
-    "display": "Carbonrs",
+    "display": "Carbon RS",
     "value": "carbonrs"
   },
   {
@@ -681,37 +681,37 @@
   },
   {
     "file": "cargobob2/hero.webp",
-    "display": "Cargobob 2",
+    "display": "Cargobob",
     "value": "cargobob2"
   },
   {
     "file": "cargobob3/hero.webp",
-    "display": "Cargobob 3",
+    "display": "Cargobob",
     "value": "cargobob3"
   },
   {
     "file": "cargobob4/hero.webp",
-    "display": "Cargobob 4",
+    "display": "Cargobob",
     "value": "cargobob4"
   },
   {
     "file": "cargobob5/hero.webp",
-    "display": "Cargobob 5",
+    "display": "DH-7 Iron Mule",
     "value": "cargobob5"
   },
   {
     "file": "cargoplane/hero.webp",
-    "display": "Cargoplane",
+    "display": "Cargo Plane",
     "value": "cargoplane"
   },
   {
     "file": "cargoplane2/hero.webp",
-    "display": "Cargoplane 2",
+    "display": "Cargo Plane",
     "value": "cargoplane2"
   },
   {
     "file": "cartuccia/hero.webp",
-    "display": "Cartuccia",
+    "display": "Cartuccia GT",
     "value": "cartuccia"
   },
   {
@@ -731,27 +731,27 @@
   },
   {
     "file": "cavalcade2/hero.webp",
-    "display": "Cavalcade 2",
+    "display": "Cavalcade",
     "value": "cavalcade2"
   },
   {
     "file": "cavalcade3/hero.webp",
-    "display": "Cavalcade 3",
+    "display": "Cavalcade XL",
     "value": "cavalcade3"
   },
   {
     "file": "cerberus/hero.webp",
-    "display": "Cerberus",
+    "display": "Apocalypse Cerberus",
     "value": "cerberus"
   },
   {
     "file": "cerberus2/hero.webp",
-    "display": "Cerberus 2",
+    "display": "Future Shock Cerberus",
     "value": "cerberus2"
   },
   {
     "file": "cerberus3/hero.webp",
-    "display": "Cerberus 3",
+    "display": "Nightmare Cerberus",
     "value": "cerberus3"
   },
   {
@@ -761,7 +761,7 @@
   },
   {
     "file": "chavosv6/hero.webp",
-    "display": "Chavosv 6",
+    "display": "Chavos V6",
     "value": "chavosv6"
   },
   {
@@ -776,12 +776,12 @@
   },
   {
     "file": "cheetah2/hero.webp",
-    "display": "Cheetah 2",
+    "display": "Cheetah Classic",
     "value": "cheetah2"
   },
   {
     "file": "cheetah3/hero.webp",
-    "display": "Cheetah 3",
+    "display": "LSCM Cheetah Classic",
     "value": "cheetah3"
   },
   {
@@ -801,7 +801,7 @@
   },
   {
     "file": "chino2/hero.webp",
-    "display": "Chino 2",
+    "display": "Chino Custom",
     "value": "chino2"
   },
   {
@@ -821,7 +821,7 @@
   },
   {
     "file": "clique2/hero.webp",
-    "display": "Clique 2",
+    "display": "Clique Wagon",
     "value": "clique2"
   },
   {
@@ -831,22 +831,22 @@
   },
   {
     "file": "coach/hero.webp",
-    "display": "Coach",
+    "display": "Dashound",
     "value": "coach"
   },
   {
     "file": "cog55/hero.webp",
-    "display": "Cog 55",
+    "display": "Cognoscenti 55",
     "value": "cog55"
   },
   {
     "file": "cog552/hero.webp",
-    "display": "Cog 552",
+    "display": "Cognoscenti 55 (Armored)",
     "value": "cog552"
   },
   {
     "file": "cogcabrio/hero.webp",
-    "display": "Cogcabrio",
+    "display": "Cognoscenti Cabrio",
     "value": "cogcabrio"
   },
   {
@@ -856,37 +856,37 @@
   },
   {
     "file": "cognoscenti2/hero.webp",
-    "display": "Cognoscenti 2",
+    "display": "Cognoscenti (Armored)",
     "value": "cognoscenti2"
   },
   {
     "file": "comet2/hero.webp",
-    "display": "Comet 2",
+    "display": "Comet",
     "value": "comet2"
   },
   {
     "file": "comet3/hero.webp",
-    "display": "Comet 3",
+    "display": "Comet Retro Custom",
     "value": "comet3"
   },
   {
     "file": "comet4/hero.webp",
-    "display": "Comet 4",
+    "display": "Comet Safari",
     "value": "comet4"
   },
   {
     "file": "comet5/hero.webp",
-    "display": "Comet 5",
+    "display": "Comet SR",
     "value": "comet5"
   },
   {
     "file": "comet6/hero.webp",
-    "display": "Comet 6",
+    "display": "Comet S2",
     "value": "comet6"
   },
   {
     "file": "comet7/hero.webp",
-    "display": "Comet 7",
+    "display": "Comet S2 Cabrio",
     "value": "comet7"
   },
   {
@@ -896,7 +896,7 @@
   },
   {
     "file": "conada2/hero.webp",
-    "display": "Conada 2",
+    "display": "Weaponized Conada",
     "value": "conada2"
   },
   {
@@ -911,27 +911,27 @@
   },
   {
     "file": "coquette2/hero.webp",
-    "display": "Coquette 2",
+    "display": "Coquette Classic",
     "value": "coquette2"
   },
   {
     "file": "coquette3/hero.webp",
-    "display": "Coquette 3",
+    "display": "Coquette BlackFin",
     "value": "coquette3"
   },
   {
     "file": "coquette4/hero.webp",
-    "display": "Coquette 4",
+    "display": "Coquette D10",
     "value": "coquette4"
   },
   {
     "file": "coquette5/hero.webp",
-    "display": "Coquette 5",
+    "display": "Coquette D1",
     "value": "coquette5"
   },
   {
     "file": "coquette6/hero.webp",
-    "display": "Coquette 6",
+    "display": "Coquette D5",
     "value": "coquette6"
   },
   {
@@ -941,7 +941,7 @@
   },
   {
     "file": "coureur/hero.webp",
-    "display": "Coureur",
+    "display": "La Coureuse",
     "value": "coureur"
   },
   {
@@ -956,7 +956,7 @@
   },
   {
     "file": "cuban800/hero.webp",
-    "display": "Cuban800",
+    "display": "Cuban 800",
     "value": "cuban800"
   },
   {
@@ -971,7 +971,7 @@
   },
   {
     "file": "cyclone2/hero.webp",
-    "display": "Cyclone 2",
+    "display": "Cyclone II",
     "value": "cyclone2"
   },
   {
@@ -986,22 +986,22 @@
   },
   {
     "file": "daemon2/hero.webp",
-    "display": "Daemon 2",
+    "display": "Daemon",
     "value": "daemon2"
   },
   {
     "file": "deathbike/hero.webp",
-    "display": "Deathbike",
+    "display": "Apocalypse Deathbike",
     "value": "deathbike"
   },
   {
     "file": "deathbike2/hero.webp",
-    "display": "Deathbike 2",
+    "display": "Future Shock Deathbike",
     "value": "deathbike2"
   },
   {
     "file": "deathbike3/hero.webp",
-    "display": "Deathbike 3",
+    "display": "Nightmare Deathbike",
     "value": "deathbike3"
   },
   {
@@ -1021,7 +1021,7 @@
   },
   {
     "file": "deveste/hero.webp",
-    "display": "Deveste",
+    "display": "Deveste Eight",
     "value": "deveste"
   },
   {
@@ -1031,12 +1031,12 @@
   },
   {
     "file": "diablous/hero.webp",
-    "display": "Diablous",
+    "display": "Diabolus",
     "value": "diablous"
   },
   {
     "file": "diablous2/hero.webp",
-    "display": "Diablous 2",
+    "display": "Diabolus Custom",
     "value": "diablous2"
   },
   {
@@ -1046,7 +1046,7 @@
   },
   {
     "file": "dilettante2/hero.webp",
-    "display": "Dilettante 2",
+    "display": "Dilettante",
     "value": "dilettante2"
   },
   {
@@ -1056,32 +1056,32 @@
   },
   {
     "file": "dinghy2/hero.webp",
-    "display": "Dinghy 2",
+    "display": "Dinghy",
     "value": "dinghy2"
   },
   {
     "file": "dinghy3/hero.webp",
-    "display": "Dinghy 3",
+    "display": "Dinghy",
     "value": "dinghy3"
   },
   {
     "file": "dinghy4/hero.webp",
-    "display": "Dinghy 4",
+    "display": "Dinghy",
     "value": "dinghy4"
   },
   {
     "file": "dinghy5/hero.webp",
-    "display": "Dinghy 5",
+    "display": "Weaponized Dinghy",
     "value": "dinghy5"
   },
   {
     "file": "dloader/hero.webp",
-    "display": "Dloader",
+    "display": "Duneloader",
     "value": "dloader"
   },
   {
     "file": "docktrailer/hero.webp",
-    "display": "Docktrailer",
+    "display": "docktrailer",
     "value": "docktrailer"
   },
   {
@@ -1101,47 +1101,47 @@
   },
   {
     "file": "dominator10/hero.webp",
-    "display": "Dominator 10",
+    "display": "Dominator FX",
     "value": "dominator10"
   },
   {
     "file": "dominator2/hero.webp",
-    "display": "Dominator 2",
+    "display": "Pisswasser Dominator",
     "value": "dominator2"
   },
   {
     "file": "dominator3/hero.webp",
-    "display": "Dominator 3",
+    "display": "Dominator GTX",
     "value": "dominator3"
   },
   {
     "file": "dominator4/hero.webp",
-    "display": "Dominator 4",
+    "display": "Apocalypse Dominator",
     "value": "dominator4"
   },
   {
     "file": "dominator5/hero.webp",
-    "display": "Dominator 5",
+    "display": "Future Shock Dominator",
     "value": "dominator5"
   },
   {
     "file": "dominator6/hero.webp",
-    "display": "Dominator 6",
+    "display": "Nightmare Dominator",
     "value": "dominator6"
   },
   {
     "file": "dominator7/hero.webp",
-    "display": "Dominator 7",
+    "display": "Dominator ASP",
     "value": "dominator7"
   },
   {
     "file": "dominator8/hero.webp",
-    "display": "Dominator 8",
+    "display": "Dominator GTT",
     "value": "dominator8"
   },
   {
     "file": "dominator9/hero.webp",
-    "display": "Dominator 9",
+    "display": "Dominator GT",
     "value": "dominator9"
   },
   {
@@ -1151,12 +1151,12 @@
   },
   {
     "file": "double/hero.webp",
-    "display": "Double",
+    "display": "Double-T",
     "value": "double"
   },
   {
     "file": "drafter/hero.webp",
-    "display": "Drafter",
+    "display": "8F Drafter",
     "value": "drafter"
   },
   {
@@ -1166,137 +1166,137 @@
   },
   {
     "file": "driftchavosv6/hero.webp",
-    "display": "Driftchavosv 6",
+    "display": "Chavos V6",
     "value": "driftchavosv6"
   },
   {
     "file": "driftcheburek/hero.webp",
-    "display": "Driftcheburek",
+    "display": "Cheburek",
     "value": "driftcheburek"
   },
   {
     "file": "driftcoquette/hero.webp",
-    "display": "Driftcoquette",
+    "display": "Coquette",
     "value": "driftcoquette"
   },
   {
     "file": "driftcypher/hero.webp",
-    "display": "Driftcypher",
+    "display": "Cypher",
     "value": "driftcypher"
   },
   {
     "file": "driftdominator10/hero.webp",
-    "display": "Driftdominator 10",
+    "display": "Dominator FX",
     "value": "driftdominator10"
   },
   {
     "file": "driftdominator8/hero.webp",
-    "display": "Driftdominator 8",
+    "display": "Dominator GTT",
     "value": "driftdominator8"
   },
   {
     "file": "driftdominator9/hero.webp",
-    "display": "Driftdominator 9",
+    "display": "Dominator GT",
     "value": "driftdominator9"
   },
   {
     "file": "driftelegy/hero.webp",
-    "display": "Driftelegy",
+    "display": "Elegy Retro Custom",
     "value": "driftelegy"
   },
   {
     "file": "drifteuros/hero.webp",
-    "display": "Drifteuros",
+    "display": "Euros",
     "value": "drifteuros"
   },
   {
     "file": "driftfr36/hero.webp",
-    "display": "Driftfr 36",
+    "display": "FR36",
     "value": "driftfr36"
   },
   {
     "file": "driftfuto/hero.webp",
-    "display": "Driftfuto",
+    "display": "Futo GTX",
     "value": "driftfuto"
   },
   {
     "file": "driftfuto2/hero.webp",
-    "display": "Driftfuto 2",
+    "display": "Futo",
     "value": "driftfuto2"
   },
   {
     "file": "driftgauntlet4/hero.webp",
-    "display": "Driftgauntlet 4",
+    "display": "Gauntlet Hellfire",
     "value": "driftgauntlet4"
   },
   {
     "file": "drifthardy/hero.webp",
-    "display": "Drifthardy",
+    "display": "Hardy",
     "value": "drifthardy"
   },
   {
     "file": "driftjester/hero.webp",
-    "display": "Driftjester",
+    "display": "Jester RR",
     "value": "driftjester"
   },
   {
     "file": "driftjester3/hero.webp",
-    "display": "Driftjester 3",
+    "display": "Jester Classic",
     "value": "driftjester3"
   },
   {
     "file": "driftkeitora/hero.webp",
-    "display": "Driftkeitora",
+    "display": "Keitora",
     "value": "driftkeitora"
   },
   {
     "file": "driftl352/hero.webp",
-    "display": "Driftl 352",
+    "display": "Drift Walton L35",
     "value": "driftl352"
   },
   {
     "file": "driftnebula/hero.webp",
-    "display": "Driftnebula",
+    "display": "Nebula Turbo",
     "value": "driftnebula"
   },
   {
     "file": "driftremus/hero.webp",
-    "display": "Driftremus",
+    "display": "Remus",
     "value": "driftremus"
   },
   {
     "file": "driftrt3000/hero.webp",
-    "display": "Driftrt3000",
+    "display": "RT3000",
     "value": "driftrt3000"
   },
   {
     "file": "driftsentinel/hero.webp",
-    "display": "Driftsentinel",
+    "display": "Sentinel Classic Widebody",
     "value": "driftsentinel"
   },
   {
     "file": "driftsentinel2/hero.webp",
-    "display": "Driftsentinel 2",
+    "display": "Sentinel XS",
     "value": "driftsentinel2"
   },
   {
     "file": "drifttampa/hero.webp",
-    "display": "Drifttampa",
+    "display": "Drift Tampa",
     "value": "drifttampa"
   },
   {
     "file": "driftvorschlag/hero.webp",
-    "display": "Driftvorschlag",
+    "display": "Vorschlaghammer",
     "value": "driftvorschlag"
   },
   {
     "file": "driftyosemite/hero.webp",
-    "display": "Driftyosemite",
+    "display": "Drift Yosemite",
     "value": "driftyosemite"
   },
   {
     "file": "driftzr350/hero.webp",
-    "display": "Driftzr350",
+    "display": "ZR350",
     "value": "driftzr350"
   },
   {
@@ -1306,12 +1306,12 @@
   },
   {
     "file": "dubsta2/hero.webp",
-    "display": "Dubsta 2",
+    "display": "Dubsta",
     "value": "dubsta2"
   },
   {
     "file": "dubsta3/hero.webp",
-    "display": "Dubsta 3",
+    "display": "Dubsta 6x6",
     "value": "dubsta3"
   },
   {
@@ -1321,12 +1321,12 @@
   },
   {
     "file": "dukes2/hero.webp",
-    "display": "Dukes 2",
+    "display": "Duke O'Death",
     "value": "dukes2"
   },
   {
     "file": "dukes3/hero.webp",
-    "display": "Dukes 3",
+    "display": "Beater Dukes",
     "value": "dukes3"
   },
   {
@@ -1336,27 +1336,27 @@
   },
   {
     "file": "dune/hero.webp",
-    "display": "Dune",
+    "display": "Dune Buggy",
     "value": "dune"
   },
   {
     "file": "dune2/hero.webp",
-    "display": "Dune 2",
+    "display": "Space Docker",
     "value": "dune2"
   },
   {
     "file": "dune3/hero.webp",
-    "display": "Dune 3",
+    "display": "Dune FAV",
     "value": "dune3"
   },
   {
     "file": "dune4/hero.webp",
-    "display": "Dune 4",
+    "display": "Ramp Buggy",
     "value": "dune4"
   },
   {
     "file": "dune5/hero.webp",
-    "display": "Dune 5",
+    "display": "Ramp Buggy",
     "value": "dune5"
   },
   {
@@ -1366,7 +1366,7 @@
   },
   {
     "file": "duster2/hero.webp",
-    "display": "Duster 2",
+    "display": "Duster 300-H",
     "value": "duster2"
   },
   {
@@ -1376,12 +1376,12 @@
   },
   {
     "file": "elegy/hero.webp",
-    "display": "Elegy",
+    "display": "Elegy Retro Custom",
     "value": "elegy"
   },
   {
     "file": "elegy2/hero.webp",
-    "display": "Elegy 2",
+    "display": "Elegy RH8",
     "value": "elegy2"
   },
   {
@@ -1401,12 +1401,12 @@
   },
   {
     "file": "emperor2/hero.webp",
-    "display": "Emperor 2",
+    "display": "Emperor",
     "value": "emperor2"
   },
   {
     "file": "emperor3/hero.webp",
-    "display": "Emperor 3",
+    "display": "Emperor",
     "value": "emperor3"
   },
   {
@@ -1416,17 +1416,17 @@
   },
   {
     "file": "entity2/hero.webp",
-    "display": "Entity 2",
+    "display": "Entity XXR",
     "value": "entity2"
   },
   {
     "file": "entity3/hero.webp",
-    "display": "Entity 3",
+    "display": "Entity MT",
     "value": "entity3"
   },
   {
     "file": "entityxf/hero.webp",
-    "display": "Entityxf",
+    "display": "Entity XF",
     "value": "entityxf"
   },
   {
@@ -1441,7 +1441,7 @@
   },
   {
     "file": "estride/hero.webp",
-    "display": "Estride",
+    "display": "E-Stride",
     "value": "estride"
   },
   {
@@ -1456,7 +1456,7 @@
   },
   {
     "file": "eurosx32/hero.webp",
-    "display": "Eurosx 32",
+    "display": "Euros X32",
     "value": "eurosx32"
   },
   {
@@ -1466,12 +1466,12 @@
   },
   {
     "file": "everon2/hero.webp",
-    "display": "Everon 2",
+    "display": "Hotring Everon",
     "value": "everon2"
   },
   {
     "file": "everon3/hero.webp",
-    "display": "Everon 3",
+    "display": "Everon RS",
     "value": "everon3"
   },
   {
@@ -1491,12 +1491,12 @@
   },
   {
     "file": "faction2/hero.webp",
-    "display": "Faction 2",
+    "display": "Faction Custom",
     "value": "faction2"
   },
   {
     "file": "faction3/hero.webp",
-    "display": "Faction 3",
+    "display": "Faction Custom Donk",
     "value": "faction3"
   },
   {
@@ -1506,37 +1506,37 @@
   },
   {
     "file": "faggio/hero.webp",
-    "display": "Faggio",
+    "display": "Faggio Sport",
     "value": "faggio"
   },
   {
     "file": "faggio2/hero.webp",
-    "display": "Faggio 2",
+    "display": "Faggio",
     "value": "faggio2"
   },
   {
     "file": "faggio3/hero.webp",
-    "display": "Faggio 3",
+    "display": "Faggio Mod",
     "value": "faggio3"
   },
   {
     "file": "fbi/hero.webp",
-    "display": "Fbi",
+    "display": "FIB",
     "value": "fbi"
   },
   {
     "file": "fbi2/hero.webp",
-    "display": "Fbi 2",
+    "display": "FIB",
     "value": "fbi2"
   },
   {
     "file": "fcr/hero.webp",
-    "display": "Fcr",
+    "display": "FCR 1000",
     "value": "fcr"
   },
   {
     "file": "fcr2/hero.webp",
-    "display": "Fcr 2",
+    "display": "FCR 1000 Custom",
     "value": "fcr2"
   },
   {
@@ -1546,27 +1546,27 @@
   },
   {
     "file": "felon2/hero.webp",
-    "display": "Felon 2",
+    "display": "Felon GT",
     "value": "felon2"
   },
   {
     "file": "feltzer2/hero.webp",
-    "display": "Feltzer 2",
+    "display": "Feltzer",
     "value": "feltzer2"
   },
   {
     "file": "feltzer3/hero.webp",
-    "display": "Feltzer 3",
+    "display": "Stirling GT",
     "value": "feltzer3"
   },
   {
     "file": "firebolt/hero.webp",
-    "display": "Firebolt",
+    "display": "Firebolt ASP",
     "value": "firebolt"
   },
   {
     "file": "firetruk/hero.webp",
-    "display": "Firetruk",
+    "display": "Fire Truck",
     "value": "firetruk"
   },
   {
@@ -1576,7 +1576,7 @@
   },
   {
     "file": "flashgt/hero.webp",
-    "display": "Flashgt",
+    "display": "Flash GT",
     "value": "flashgt"
   },
   {
@@ -1586,17 +1586,17 @@
   },
   {
     "file": "flatbed2/hero.webp",
-    "display": "Flatbed 2",
+    "display": "Custom Flatbed",
     "value": "flatbed2"
   },
   {
     "file": "fmj/hero.webp",
-    "display": "Fmj",
+    "display": "FMJ",
     "value": "fmj"
   },
   {
     "file": "fmj2/hero.webp",
-    "display": "Fmj 2",
+    "display": "FMJ MK V",
     "value": "fmj2"
   },
   {
@@ -1606,22 +1606,22 @@
   },
   {
     "file": "formula/hero.webp",
-    "display": "Formula",
+    "display": "PR4",
     "value": "formula"
   },
   {
     "file": "formula2/hero.webp",
-    "display": "Formula 2",
+    "display": "R88",
     "value": "formula2"
   },
   {
     "file": "fq2/hero.webp",
-    "display": "Fq 2",
+    "display": "FQ 2",
     "value": "fq2"
   },
   {
     "file": "fr36/hero.webp",
-    "display": "Fr 36",
+    "display": "FR36",
     "value": "fr36"
   },
   {
@@ -1631,47 +1631,47 @@
   },
   {
     "file": "freight/hero.webp",
-    "display": "Freight",
+    "display": "Freight Train",
     "value": "freight"
   },
   {
     "file": "freight2/hero.webp",
-    "display": "Freight 2",
+    "display": "Freight Train",
     "value": "freight2"
   },
   {
     "file": "freightcar/hero.webp",
-    "display": "Freightcar",
+    "display": "Freight Train",
     "value": "freightcar"
   },
   {
     "file": "freightcar2/hero.webp",
-    "display": "Freightcar 2",
+    "display": "Freight Train",
     "value": "freightcar2"
   },
   {
     "file": "freightcar3/hero.webp",
-    "display": "Freightcar 3",
+    "display": "Freight Train",
     "value": "freightcar3"
   },
   {
     "file": "freightcont1/hero.webp",
-    "display": "Freightcont1",
+    "display": "Freight Train",
     "value": "freightcont1"
   },
   {
     "file": "freightcont2/hero.webp",
-    "display": "Freightcont 2",
+    "display": "Freight Train",
     "value": "freightcont2"
   },
   {
     "file": "freightgrain/hero.webp",
-    "display": "Freightgrain",
+    "display": "Freight Train",
     "value": "freightgrain"
   },
   {
     "file": "freighttrailer/hero.webp",
-    "display": "Freighttrailer",
+    "display": "freighttrailer",
     "value": "freighttrailer"
   },
   {
@@ -1681,7 +1681,7 @@
   },
   {
     "file": "frogger2/hero.webp",
-    "display": "Frogger 2",
+    "display": "Frogger",
     "value": "frogger2"
   },
   {
@@ -1696,7 +1696,7 @@
   },
   {
     "file": "furoregt/hero.webp",
-    "display": "Furoregt",
+    "display": "Furore GT",
     "value": "furoregt"
   },
   {
@@ -1711,7 +1711,7 @@
   },
   {
     "file": "futo2/hero.webp",
-    "display": "Futo 2",
+    "display": "Futo GTX",
     "value": "futo2"
   },
   {
@@ -1726,42 +1726,42 @@
   },
   {
     "file": "gauntlet2/hero.webp",
-    "display": "Gauntlet 2",
+    "display": "Redwood Gauntlet",
     "value": "gauntlet2"
   },
   {
     "file": "gauntlet3/hero.webp",
-    "display": "Gauntlet 3",
+    "display": "Gauntlet Classic",
     "value": "gauntlet3"
   },
   {
     "file": "gauntlet4/hero.webp",
-    "display": "Gauntlet 4",
+    "display": "Gauntlet Hellfire",
     "value": "gauntlet4"
   },
   {
     "file": "gauntlet5/hero.webp",
-    "display": "Gauntlet 5",
+    "display": "Gauntlet Classic Custom",
     "value": "gauntlet5"
   },
   {
     "file": "gauntlet6/hero.webp",
-    "display": "Gauntlet 6",
+    "display": "Hotring Hellfire",
     "value": "gauntlet6"
   },
   {
     "file": "gb200/hero.webp",
-    "display": "Gb200",
+    "display": "GB200",
     "value": "gb200"
   },
   {
     "file": "gburrito/hero.webp",
-    "display": "Gburrito",
+    "display": "Gang Burrito",
     "value": "gburrito"
   },
   {
     "file": "gburrito2/hero.webp",
-    "display": "Gburrito 2",
+    "display": "Gang Burrito",
     "value": "gburrito2"
   },
   {
@@ -1771,12 +1771,12 @@
   },
   {
     "file": "glendale2/hero.webp",
-    "display": "Glendale 2",
+    "display": "Glendale Custom",
     "value": "glendale2"
   },
   {
     "file": "gp1/hero.webp",
-    "display": "Gp1",
+    "display": "GP1",
     "value": "gp1"
   },
   {
@@ -1791,7 +1791,7 @@
   },
   {
     "file": "granger2/hero.webp",
-    "display": "Granger 2",
+    "display": "Granger 3600LX",
     "value": "granger2"
   },
   {
@@ -1811,12 +1811,12 @@
   },
   {
     "file": "gt500/hero.webp",
-    "display": "Gt500",
+    "display": "GT500",
     "value": "gt500"
   },
   {
     "file": "gt750/hero.webp",
-    "display": "Gt750",
+    "display": "GT750",
     "value": "gt750"
   },
   {
@@ -1836,17 +1836,17 @@
   },
   {
     "file": "hakuchou2/hero.webp",
-    "display": "Hakuchou 2",
+    "display": "Hakuchou Drag",
     "value": "hakuchou2"
   },
   {
     "file": "halftrack/hero.webp",
-    "display": "Halftrack",
+    "display": "Half-track",
     "value": "halftrack"
   },
   {
     "file": "handler/hero.webp",
-    "display": "Handler",
+    "display": "Dock Handler",
     "value": "handler"
   },
   {
@@ -1861,7 +1861,7 @@
   },
   {
     "file": "hauler2/hero.webp",
-    "display": "Hauler 2",
+    "display": "Hauler Custom",
     "value": "hauler2"
   },
   {
@@ -1896,22 +1896,22 @@
   },
   {
     "file": "hotring/hero.webp",
-    "display": "Hotring",
+    "display": "Hotring Sabre",
     "value": "hotring"
   },
   {
     "file": "howard/hero.webp",
-    "display": "Howard",
+    "display": "Howard NX-25",
     "value": "howard"
   },
   {
     "file": "hunter/hero.webp",
-    "display": "Hunter",
+    "display": "FH-1 Hunter",
     "value": "hunter"
   },
   {
     "file": "huntley/hero.webp",
-    "display": "Huntley",
+    "display": "Huntley S",
     "value": "huntley"
   },
   {
@@ -1931,7 +1931,7 @@
   },
   {
     "file": "ignus2/hero.webp",
-    "display": "Ignus 2",
+    "display": "Weaponized Ignus",
     "value": "ignus2"
   },
   {
@@ -1946,42 +1946,42 @@
   },
   {
     "file": "impaler2/hero.webp",
-    "display": "Impaler 2",
+    "display": "Apocalypse Impaler",
     "value": "impaler2"
   },
   {
     "file": "impaler3/hero.webp",
-    "display": "Impaler 3",
+    "display": "Future Shock Impaler",
     "value": "impaler3"
   },
   {
     "file": "impaler4/hero.webp",
-    "display": "Impaler 4",
+    "display": "Nightmare Impaler",
     "value": "impaler4"
   },
   {
     "file": "impaler5/hero.webp",
-    "display": "Impaler 5",
+    "display": "Impaler SZ",
     "value": "impaler5"
   },
   {
     "file": "impaler6/hero.webp",
-    "display": "Impaler 6",
+    "display": "Impaler LX",
     "value": "impaler6"
   },
   {
     "file": "imperator/hero.webp",
-    "display": "Imperator",
+    "display": "Apocalypse Imperator",
     "value": "imperator"
   },
   {
     "file": "imperator2/hero.webp",
-    "display": "Imperator 2",
+    "display": "Future Shock Imperator",
     "value": "imperator2"
   },
   {
     "file": "imperator3/hero.webp",
-    "display": "Imperator 3",
+    "display": "Nightmare Imperator",
     "value": "imperator3"
   },
   {
@@ -1991,7 +1991,7 @@
   },
   {
     "file": "inductor2/hero.webp",
-    "display": "Inductor 2",
+    "display": "Junk Energy Inductor",
     "value": "inductor2"
   },
   {
@@ -2001,7 +2001,7 @@
   },
   {
     "file": "infernus2/hero.webp",
-    "display": "Infernus 2",
+    "display": "Infernus Classic",
     "value": "infernus2"
   },
   {
@@ -2016,17 +2016,17 @@
   },
   {
     "file": "insurgent/hero.webp",
-    "display": "Insurgent",
+    "display": "Insurgent Pick-Up",
     "value": "insurgent"
   },
   {
     "file": "insurgent2/hero.webp",
-    "display": "Insurgent 2",
+    "display": "Insurgent",
     "value": "insurgent2"
   },
   {
     "file": "insurgent3/hero.webp",
-    "display": "Insurgent 3",
+    "display": "Insurgent Pick-Up Custom",
     "value": "insurgent3"
   },
   {
@@ -2036,67 +2036,67 @@
   },
   {
     "file": "issi2/hero.webp",
-    "display": "Issi 2",
+    "display": "Issi",
     "value": "issi2"
   },
   {
     "file": "issi3/hero.webp",
-    "display": "Issi 3",
+    "display": "Issi Classic",
     "value": "issi3"
   },
   {
     "file": "issi4/hero.webp",
-    "display": "Issi 4",
+    "display": "Apocalypse Issi",
     "value": "issi4"
   },
   {
     "file": "issi5/hero.webp",
-    "display": "Issi 5",
+    "display": "Future Shock Issi",
     "value": "issi5"
   },
   {
     "file": "issi6/hero.webp",
-    "display": "Issi 6",
+    "display": "Nightmare Issi",
     "value": "issi6"
   },
   {
     "file": "issi7/hero.webp",
-    "display": "Issi 7",
+    "display": "Issi Sport",
     "value": "issi7"
   },
   {
     "file": "issi8/hero.webp",
-    "display": "Issi 8",
+    "display": "Issi Rally",
     "value": "issi8"
   },
   {
     "file": "itali2/hero.webp",
-    "display": "Itali 2",
+    "display": "Itali Classic",
     "value": "itali2"
   },
   {
     "file": "italigtb/hero.webp",
-    "display": "Italigtb",
+    "display": "Itali GTB",
     "value": "italigtb"
   },
   {
     "file": "italigtb2/hero.webp",
-    "display": "Italigtb 2",
+    "display": "Itali GTB Custom",
     "value": "italigtb2"
   },
   {
     "file": "italigto/hero.webp",
-    "display": "Italigto",
+    "display": "Itali GTO",
     "value": "italigto"
   },
   {
     "file": "italirsx/hero.webp",
-    "display": "Italirsx",
+    "display": "Itali RSX",
     "value": "italirsx"
   },
   {
     "file": "iwagen/hero.webp",
-    "display": "Iwagen",
+    "display": "I-Wagen",
     "value": "iwagen"
   },
   {
@@ -2106,12 +2106,12 @@
   },
   {
     "file": "jb700/hero.webp",
-    "display": "Jb700",
+    "display": "JB 700",
     "value": "jb700"
   },
   {
     "file": "jb7002/hero.webp",
-    "display": "Jb 7002",
+    "display": "JB 700W",
     "value": "jb7002"
   },
   {
@@ -2121,22 +2121,22 @@
   },
   {
     "file": "jester2/hero.webp",
-    "display": "Jester 2",
+    "display": "Jester (Racecar)",
     "value": "jester2"
   },
   {
     "file": "jester3/hero.webp",
-    "display": "Jester 3",
+    "display": "Jester Classic",
     "value": "jester3"
   },
   {
     "file": "jester4/hero.webp",
-    "display": "Jester 4",
+    "display": "Jester RR",
     "value": "jester4"
   },
   {
     "file": "jester5/hero.webp",
-    "display": "Jester 5",
+    "display": "Jester RR Widebody",
     "value": "jester5"
   },
   {
@@ -2156,7 +2156,7 @@
   },
   {
     "file": "journey2/hero.webp",
-    "display": "Journey 2",
+    "display": "Journey II",
     "value": "journey2"
   },
   {
@@ -2181,12 +2181,12 @@
   },
   {
     "file": "kanjo/hero.webp",
-    "display": "Kanjo",
+    "display": "Blista Kanjo",
     "value": "kanjo"
   },
   {
     "file": "kanjosj/hero.webp",
-    "display": "Kanjosj",
+    "display": "Kanjo SJ",
     "value": "kanjosj"
   },
   {
@@ -2201,7 +2201,7 @@
   },
   {
     "file": "khanjali/hero.webp",
-    "display": "Khanjali",
+    "display": "TM-02 Khanjali",
     "value": "khanjali"
   },
   {
@@ -2226,17 +2226,17 @@
   },
   {
     "file": "kuruma2/hero.webp",
-    "display": "Kuruma 2",
+    "display": "Kuruma (Armored)",
     "value": "kuruma2"
   },
   {
     "file": "l35/hero.webp",
-    "display": "L 35",
+    "display": "Walton L35",
     "value": "l35"
   },
   {
     "file": "l352/hero.webp",
-    "display": "L 352",
+    "display": "Walton L35 Stock",
     "value": "l352"
   },
   {
@@ -2246,22 +2246,22 @@
   },
   {
     "file": "landstalker2/hero.webp",
-    "display": "Landstalker 2",
+    "display": "Landstalker XL",
     "value": "landstalker2"
   },
   {
     "file": "laufer/hero.webp",
-    "display": "Laufer",
+    "display": "L\u00e4ufer",
     "value": "laufer"
   },
   {
     "file": "lazer/hero.webp",
-    "display": "Lazer",
+    "display": "P-996 LAZER",
     "value": "lazer"
   },
   {
     "file": "le7b/hero.webp",
-    "display": "Le7b",
+    "display": "RE-7B",
     "value": "le7b"
   },
   {
@@ -2271,17 +2271,17 @@
   },
   {
     "file": "lguard/hero.webp",
-    "display": "Lguard",
+    "display": "Lifeguard",
     "value": "lguard"
   },
   {
     "file": "limo2/hero.webp",
-    "display": "Limo 2",
+    "display": "Turreted Limo",
     "value": "limo2"
   },
   {
     "file": "lm87/hero.webp",
-    "display": "Lm 87",
+    "display": "LM87",
     "value": "lm87"
   },
   {
@@ -2296,7 +2296,7 @@
   },
   {
     "file": "lrcgt/hero.webp",
-    "display": "Lrcgt",
+    "display": "LRC GT",
     "value": "lrcgt"
   },
   {
@@ -2316,7 +2316,7 @@
   },
   {
     "file": "luxor2/hero.webp",
-    "display": "Luxor 2",
+    "display": "Luxor Deluxe",
     "value": "luxor2"
   },
   {
@@ -2341,7 +2341,7 @@
   },
   {
     "file": "manana2/hero.webp",
-    "display": "Manana 2",
+    "display": "Manana Custom",
     "value": "manana2"
   },
   {
@@ -2351,12 +2351,12 @@
   },
   {
     "file": "manchez2/hero.webp",
-    "display": "Manchez 2",
+    "display": "Manchez Scout",
     "value": "manchez2"
   },
   {
     "file": "manchez3/hero.webp",
-    "display": "Manchez 3",
+    "display": "Manchez Scout C",
     "value": "manchez3"
   },
   {
@@ -2376,7 +2376,7 @@
   },
   {
     "file": "massacro2/hero.webp",
-    "display": "Massacro 2",
+    "display": "Massacro (Racecar)",
     "value": "massacro2"
   },
   {
@@ -2386,7 +2386,7 @@
   },
   {
     "file": "maverick2/hero.webp",
-    "display": "Maverick 2",
+    "display": "Higgins Helitours Maverick",
     "value": "maverick2"
   },
   {
@@ -2406,27 +2406,27 @@
   },
   {
     "file": "mesa2/hero.webp",
-    "display": "Mesa 2",
+    "display": "Mesa",
     "value": "mesa2"
   },
   {
     "file": "mesa3/hero.webp",
-    "display": "Mesa 3",
+    "display": "Mesa",
     "value": "mesa3"
   },
   {
     "file": "metrotrain/hero.webp",
-    "display": "Metrotrain",
+    "display": "Freight Train",
     "value": "metrotrain"
   },
   {
     "file": "michelli/hero.webp",
-    "display": "Michelli",
+    "display": "Michelli GT",
     "value": "michelli"
   },
   {
     "file": "microlight/hero.webp",
-    "display": "Microlight",
+    "display": "Ultralight",
     "value": "microlight"
   },
   {
@@ -2441,7 +2441,7 @@
   },
   {
     "file": "minitank/hero.webp",
-    "display": "Minitank",
+    "display": "Invade and Persuade Tank",
     "value": "minitank"
   },
   {
@@ -2451,7 +2451,7 @@
   },
   {
     "file": "minivan2/hero.webp",
-    "display": "Minivan 2",
+    "display": "Minivan Custom",
     "value": "minivan2"
   },
   {
@@ -2461,7 +2461,7 @@
   },
   {
     "file": "mixer2/hero.webp",
-    "display": "Mixer 2",
+    "display": "Mixer",
     "value": "mixer2"
   },
   {
@@ -2471,7 +2471,7 @@
   },
   {
     "file": "molotok/hero.webp",
-    "display": "Molotok",
+    "display": "V-65 Molotok",
     "value": "molotok"
   },
   {
@@ -2481,27 +2481,27 @@
   },
   {
     "file": "monster/hero.webp",
-    "display": "Monster",
+    "display": "The Liberator",
     "value": "monster"
   },
   {
     "file": "monster3/hero.webp",
-    "display": "Monster 3",
+    "display": "Apocalypse Sasquatch",
     "value": "monster3"
   },
   {
     "file": "monster4/hero.webp",
-    "display": "Monster 4",
+    "display": "Future Shock Sasquatch",
     "value": "monster4"
   },
   {
     "file": "monster5/hero.webp",
-    "display": "Monster 5",
+    "display": "Nightmare Sasquatch",
     "value": "monster5"
   },
   {
     "file": "monstrociti/hero.webp",
-    "display": "Monstrociti",
+    "display": "MonstroCiti",
     "value": "monstrociti"
   },
   {
@@ -2511,12 +2511,12 @@
   },
   {
     "file": "moonbeam2/hero.webp",
-    "display": "Moonbeam 2",
+    "display": "Moonbeam Custom",
     "value": "moonbeam2"
   },
   {
     "file": "mower/hero.webp",
-    "display": "Mower",
+    "display": "Lawn Mower",
     "value": "mower"
   },
   {
@@ -2526,27 +2526,27 @@
   },
   {
     "file": "mule2/hero.webp",
-    "display": "Mule 2",
+    "display": "Mule",
     "value": "mule2"
   },
   {
     "file": "mule3/hero.webp",
-    "display": "Mule 3",
+    "display": "Mule",
     "value": "mule3"
   },
   {
     "file": "mule4/hero.webp",
-    "display": "Mule 4",
+    "display": "Mule Custom",
     "value": "mule4"
   },
   {
     "file": "mule5/hero.webp",
-    "display": "Mule 5",
+    "display": "Mule",
     "value": "mule5"
   },
   {
     "file": "nebula/hero.webp",
-    "display": "Nebula",
+    "display": "Nebula Turbo",
     "value": "nebula"
   },
   {
@@ -2571,7 +2571,7 @@
   },
   {
     "file": "nero2/hero.webp",
-    "display": "Nero 2",
+    "display": "Nero Custom",
     "value": "nero2"
   },
   {
@@ -2596,12 +2596,12 @@
   },
   {
     "file": "ninef/hero.webp",
-    "display": "Ninef",
+    "display": "9F",
     "value": "ninef"
   },
   {
     "file": "ninef2/hero.webp",
-    "display": "Ninef 2",
+    "display": "9F Cabrio",
     "value": "ninef2"
   },
   {
@@ -2611,7 +2611,7 @@
   },
   {
     "file": "nokota/hero.webp",
-    "display": "Nokota",
+    "display": "P-45 Nokota",
     "value": "nokota"
   },
   {
@@ -2626,17 +2626,17 @@
   },
   {
     "file": "omnisegt/hero.webp",
-    "display": "Omnisegt",
+    "display": "Omnis e-GT",
     "value": "omnisegt"
   },
   {
     "file": "openwheel1/hero.webp",
-    "display": "Openwheel1",
+    "display": "BR8",
     "value": "openwheel1"
   },
   {
     "file": "openwheel2/hero.webp",
-    "display": "Openwheel 2",
+    "display": "DR1",
     "value": "openwheel2"
   },
   {
@@ -2646,17 +2646,17 @@
   },
   {
     "file": "oppressor2/hero.webp",
-    "display": "Oppressor 2",
+    "display": "Oppressor Mk II",
     "value": "oppressor2"
   },
   {
     "file": "oracle/hero.webp",
-    "display": "Oracle",
+    "display": "Oracle XS",
     "value": "oracle"
   },
   {
     "file": "oracle2/hero.webp",
-    "display": "Oracle 2",
+    "display": "Oracle",
     "value": "oracle2"
   },
   {
@@ -2691,17 +2691,17 @@
   },
   {
     "file": "paragon/hero.webp",
-    "display": "Paragon",
+    "display": "Paragon R",
     "value": "paragon"
   },
   {
     "file": "paragon2/hero.webp",
-    "display": "Paragon 2",
+    "display": "Paragon R (Armored)",
     "value": "paragon2"
   },
   {
     "file": "paragon3/hero.webp",
-    "display": "Paragon 3",
+    "display": "Paragon S",
     "value": "paragon3"
   },
   {
@@ -2716,32 +2716,32 @@
   },
   {
     "file": "patriot2/hero.webp",
-    "display": "Patriot 2",
+    "display": "Patriot Stretch",
     "value": "patriot2"
   },
   {
     "file": "patriot3/hero.webp",
-    "display": "Patriot 3",
+    "display": "Patriot Mil-Spec",
     "value": "patriot3"
   },
   {
     "file": "patrolboat/hero.webp",
-    "display": "Patrolboat",
+    "display": "Kurtz 31 Patrol Boat",
     "value": "patrolboat"
   },
   {
     "file": "pbus/hero.webp",
-    "display": "Pbus",
+    "display": "Prison Bus",
     "value": "pbus"
   },
   {
     "file": "pbus2/hero.webp",
-    "display": "Pbus 2",
+    "display": "Festival Bus",
     "value": "pbus2"
   },
   {
     "file": "pcj/hero.webp",
-    "display": "Pcj",
+    "display": "PCJ 600",
     "value": "pcj"
   },
   {
@@ -2756,7 +2756,7 @@
   },
   {
     "file": "penumbra2/hero.webp",
-    "display": "Penumbra 2",
+    "display": "Penumbra FF",
     "value": "penumbra2"
   },
   {
@@ -2766,17 +2766,17 @@
   },
   {
     "file": "peyote2/hero.webp",
-    "display": "Peyote 2",
+    "display": "Peyote Gasser",
     "value": "peyote2"
   },
   {
     "file": "peyote3/hero.webp",
-    "display": "Peyote 3",
+    "display": "Peyote Custom",
     "value": "peyote3"
   },
   {
     "file": "pfister811/hero.webp",
-    "display": "Pfister811",
+    "display": "811",
     "value": "pfister811"
   },
   {
@@ -2786,17 +2786,17 @@
   },
   {
     "file": "phantom2/hero.webp",
-    "display": "Phantom 2",
+    "display": "Phantom Wedge",
     "value": "phantom2"
   },
   {
     "file": "phantom3/hero.webp",
-    "display": "Phantom 3",
+    "display": "Phantom Custom",
     "value": "phantom3"
   },
   {
     "file": "phantom4/hero.webp",
-    "display": "Phantom 4",
+    "display": "Phantom",
     "value": "phantom4"
   },
   {
@@ -2821,132 +2821,132 @@
   },
   {
     "file": "pizzaboy/hero.webp",
-    "display": "Pizzaboy",
+    "display": "Pizza Boy",
     "value": "pizzaboy"
   },
   {
     "file": "polbuffalo/hero.webp",
-    "display": "Polbuffalo",
+    "display": "Buffalo Cruiser",
     "value": "polbuffalo"
   },
   {
     "file": "polbuffalo6/hero.webp",
-    "display": "Polbuffalo 6",
+    "display": "Buffalo STX Pursuit",
     "value": "polbuffalo6"
   },
   {
     "file": "polcaracara/hero.webp",
-    "display": "Polcaracara",
+    "display": "Caracara Pursuit",
     "value": "polcaracara"
   },
   {
     "file": "polcoquette4/hero.webp",
-    "display": "Polcoquette 4",
+    "display": "Coquette D10 Pursuit",
     "value": "polcoquette4"
   },
   {
     "file": "poldominator10/hero.webp",
-    "display": "Poldominator 10",
+    "display": "Dominator FX Interceptor",
     "value": "poldominator10"
   },
   {
     "file": "poldorado/hero.webp",
-    "display": "Poldorado",
+    "display": "Dorado Cruiser",
     "value": "poldorado"
   },
   {
     "file": "polfaction2/hero.webp",
-    "display": "Polfaction 2",
+    "display": "Outreach Faction",
     "value": "polfaction2"
   },
   {
     "file": "polgauntlet/hero.webp",
-    "display": "Polgauntlet",
+    "display": "Gauntlet Interceptor",
     "value": "polgauntlet"
   },
   {
     "file": "polgreenwood/hero.webp",
-    "display": "Polgreenwood",
+    "display": "Greenwood Cruiser",
     "value": "polgreenwood"
   },
   {
     "file": "police/hero.webp",
-    "display": "Police",
+    "display": "Police Cruiser",
     "value": "police"
   },
   {
     "file": "police2/hero.webp",
-    "display": "Police 2",
+    "display": "Police Cruiser",
     "value": "police2"
   },
   {
     "file": "police3/hero.webp",
-    "display": "Police 3",
+    "display": "Police Cruiser",
     "value": "police3"
   },
   {
     "file": "police4/hero.webp",
-    "display": "Police 4",
+    "display": "Unmarked Cruiser",
     "value": "police4"
   },
   {
     "file": "police5/hero.webp",
-    "display": "Police 5",
+    "display": "Stanier LE Cruiser",
     "value": "police5"
   },
   {
     "file": "policeb/hero.webp",
-    "display": "Policeb",
+    "display": "Police Bike",
     "value": "policeb"
   },
   {
     "file": "policeb2/hero.webp",
-    "display": "Policeb 2",
+    "display": "Police Bike",
     "value": "policeb2"
   },
   {
     "file": "policeold1/hero.webp",
-    "display": "Policeold1",
+    "display": "Police Rancher",
     "value": "policeold1"
   },
   {
     "file": "policeold2/hero.webp",
-    "display": "Policeold 2",
+    "display": "Police Roadcruiser",
     "value": "policeold2"
   },
   {
     "file": "policet/hero.webp",
-    "display": "Policet",
+    "display": "Police Transporter",
     "value": "policet"
   },
   {
     "file": "policet3/hero.webp",
-    "display": "Policet 3",
+    "display": "Burrito (Bail Enforcement)",
     "value": "policet3"
   },
   {
     "file": "polignus/hero.webp",
-    "display": "Polignus",
+    "display": "Ignus Pursuit",
     "value": "polignus"
   },
   {
     "file": "polimpaler5/hero.webp",
-    "display": "Polimpaler 5",
+    "display": "Impaler SZ Cruiser",
     "value": "polimpaler5"
   },
   {
     "file": "polimpaler6/hero.webp",
-    "display": "Polimpaler 6",
+    "display": "Impaler LX Cruiser",
     "value": "polimpaler6"
   },
   {
     "file": "polmav/hero.webp",
-    "display": "Polmav",
+    "display": "Police Maverick",
     "value": "polmav"
   },
   {
     "file": "polterminus/hero.webp",
-    "display": "Polterminus",
+    "display": "Terminus Patrol",
     "value": "polterminus"
   },
   {
@@ -2956,7 +2956,7 @@
   },
   {
     "file": "pony2/hero.webp",
-    "display": "Pony 2",
+    "display": "Pony",
     "value": "pony2"
   },
   {
@@ -2971,7 +2971,7 @@
   },
   {
     "file": "pounder2/hero.webp",
-    "display": "Pounder 2",
+    "display": "Pounder Custom",
     "value": "pounder2"
   },
   {
@@ -2986,12 +2986,12 @@
   },
   {
     "file": "pranger/hero.webp",
-    "display": "Pranger",
+    "display": "Park Ranger",
     "value": "pranger"
   },
   {
     "file": "predator/hero.webp",
-    "display": "Predator",
+    "display": "Police Predator",
     "value": "predator"
   },
   {
@@ -3011,17 +3011,17 @@
   },
   {
     "file": "primo2/hero.webp",
-    "display": "Primo 2",
+    "display": "Primo Custom",
     "value": "primo2"
   },
   {
     "file": "proptrailer/hero.webp",
-    "display": "Proptrailer",
+    "display": "proptrailer",
     "value": "proptrailer"
   },
   {
     "file": "prototipo/hero.webp",
-    "display": "Prototipo",
+    "display": "X80 Proto",
     "value": "prototipo"
   },
   {
@@ -3031,12 +3031,12 @@
   },
   {
     "file": "r300/hero.webp",
-    "display": "R300",
+    "display": "300R",
     "value": "r300"
   },
   {
     "file": "radi/hero.webp",
-    "display": "Radi",
+    "display": "Radius",
     "value": "radi"
   },
   {
@@ -3046,47 +3046,47 @@
   },
   {
     "file": "raiju/hero.webp",
-    "display": "Raiju",
+    "display": "F-160 Raiju",
     "value": "raiju"
   },
   {
     "file": "raketrailer/hero.webp",
-    "display": "Raketrailer",
+    "display": "Trailer",
     "value": "raketrailer"
   },
   {
     "file": "rallytruck/hero.webp",
-    "display": "Rallytruck",
+    "display": "Dune",
     "value": "rallytruck"
   },
   {
     "file": "rancherxl/hero.webp",
-    "display": "Rancherxl",
+    "display": "Rancher XL",
     "value": "rancherxl"
   },
   {
     "file": "rancherxl2/hero.webp",
-    "display": "Rancherxl 2",
+    "display": "Rancher XL",
     "value": "rancherxl2"
   },
   {
     "file": "rapidgt/hero.webp",
-    "display": "Rapidgt",
+    "display": "Rapid GT",
     "value": "rapidgt"
   },
   {
     "file": "rapidgt2/hero.webp",
-    "display": "Rapidgt 2",
+    "display": "Rapid GT",
     "value": "rapidgt2"
   },
   {
     "file": "rapidgt3/hero.webp",
-    "display": "Rapidgt 3",
+    "display": "Rapid GT Classic",
     "value": "rapidgt3"
   },
   {
     "file": "rapidgt4/hero.webp",
-    "display": "Rapidgt 4",
+    "display": "Rapid GT X",
     "value": "rapidgt4"
   },
   {
@@ -3096,7 +3096,7 @@
   },
   {
     "file": "ratbike/hero.webp",
-    "display": "Ratbike",
+    "display": "Rat Bike",
     "value": "ratbike"
   },
   {
@@ -3106,17 +3106,17 @@
   },
   {
     "file": "ratloader/hero.webp",
-    "display": "Ratloader",
+    "display": "Rat-Loader",
     "value": "ratloader"
   },
   {
     "file": "ratloader2/hero.webp",
-    "display": "Ratloader 2",
+    "display": "Rat-Truck",
     "value": "ratloader2"
   },
   {
     "file": "rcbandito/hero.webp",
-    "display": "Rcbandito",
+    "display": "RC Bandito",
     "value": "rcbandito"
   },
   {
@@ -3126,17 +3126,17 @@
   },
   {
     "file": "rebel/hero.webp",
-    "display": "Rebel",
+    "display": "Rusty Rebel",
     "value": "rebel"
   },
   {
     "file": "rebel2/hero.webp",
-    "display": "Rebel 2",
+    "display": "Rebel",
     "value": "rebel2"
   },
   {
     "file": "rebla/hero.webp",
-    "display": "Rebla",
+    "display": "Rebla GTS",
     "value": "rebla"
   },
   {
@@ -3156,7 +3156,7 @@
   },
   {
     "file": "rentalbus/hero.webp",
-    "display": "Rentalbus",
+    "display": "Rental Shuttle Bus",
     "value": "rentalbus"
   },
   {
@@ -3166,7 +3166,7 @@
   },
   {
     "file": "retinue2/hero.webp",
-    "display": "Retinue 2",
+    "display": "Retinue Mk II",
     "value": "retinue2"
   },
   {
@@ -3186,7 +3186,7 @@
   },
   {
     "file": "rhino/hero.webp",
-    "display": "Rhino",
+    "display": "Rhino Tank",
     "value": "rhino"
   },
   {
@@ -3196,12 +3196,12 @@
   },
   {
     "file": "riot/hero.webp",
-    "display": "Riot",
+    "display": "Police Riot",
     "value": "riot"
   },
   {
     "file": "riot2/hero.webp",
-    "display": "Riot 2",
+    "display": "RCV",
     "value": "riot2"
   },
   {
@@ -3221,17 +3221,17 @@
   },
   {
     "file": "romero/hero.webp",
-    "display": "Romero",
+    "display": "Romero Hearse",
     "value": "romero"
   },
   {
     "file": "rrocket/hero.webp",
-    "display": "Rrocket",
+    "display": "Rampant Rocket",
     "value": "rrocket"
   },
   {
     "file": "rt3000/hero.webp",
-    "display": "Rt3000",
+    "display": "RT3000",
     "value": "rt3000"
   },
   {
@@ -3251,17 +3251,17 @@
   },
   {
     "file": "ruiner2/hero.webp",
-    "display": "Ruiner 2",
+    "display": "Ruiner 2000",
     "value": "ruiner2"
   },
   {
     "file": "ruiner3/hero.webp",
-    "display": "Ruiner 3",
+    "display": "Ruiner",
     "value": "ruiner3"
   },
   {
     "file": "ruiner4/hero.webp",
-    "display": "Ruiner 4",
+    "display": "Ruiner ZZ-8",
     "value": "ruiner4"
   },
   {
@@ -3271,12 +3271,12 @@
   },
   {
     "file": "rumpo2/hero.webp",
-    "display": "Rumpo 2",
+    "display": "Rumpo",
     "value": "rumpo2"
   },
   {
     "file": "rumpo3/hero.webp",
-    "display": "Rumpo 3",
+    "display": "Rumpo Custom",
     "value": "rumpo3"
   },
   {
@@ -3286,22 +3286,22 @@
   },
   {
     "file": "s80/hero.webp",
-    "display": "S80",
+    "display": "S80RR",
     "value": "s80"
   },
   {
     "file": "s95/hero.webp",
-    "display": "S 95",
+    "display": "S95",
     "value": "s95"
   },
   {
     "file": "sabregt/hero.webp",
-    "display": "Sabregt",
+    "display": "Sabre Turbo",
     "value": "sabregt"
   },
   {
     "file": "sabregt2/hero.webp",
-    "display": "Sabregt 2",
+    "display": "Sabre Turbo Custom",
     "value": "sabregt2"
   },
   {
@@ -3311,17 +3311,17 @@
   },
   {
     "file": "sadler2/hero.webp",
-    "display": "Sadler 2",
+    "display": "Sadler",
     "value": "sadler2"
   },
   {
     "file": "sanchez/hero.webp",
-    "display": "Sanchez",
+    "display": "Sanchez (livery)",
     "value": "sanchez"
   },
   {
     "file": "sanchez2/hero.webp",
-    "display": "Sanchez 2",
+    "display": "Sanchez",
     "value": "sanchez2"
   },
   {
@@ -3331,12 +3331,12 @@
   },
   {
     "file": "sandking/hero.webp",
-    "display": "Sandking",
+    "display": "Sandking XL",
     "value": "sandking"
   },
   {
     "file": "sandking2/hero.webp",
-    "display": "Sandking 2",
+    "display": "Sandking SWB",
     "value": "sandking2"
   },
   {
@@ -3351,57 +3351,57 @@
   },
   {
     "file": "sc1/hero.webp",
-    "display": "Sc1",
+    "display": "SC1",
     "value": "sc1"
   },
   {
     "file": "scarab/hero.webp",
-    "display": "Scarab",
+    "display": "Apocalypse Scarab",
     "value": "scarab"
   },
   {
     "file": "scarab2/hero.webp",
-    "display": "Scarab 2",
+    "display": "Future Shock Scarab",
     "value": "scarab2"
   },
   {
     "file": "scarab3/hero.webp",
-    "display": "Scarab 3",
+    "display": "Nightmare Scarab",
     "value": "scarab3"
   },
   {
     "file": "schafter2/hero.webp",
-    "display": "Schafter 2",
+    "display": "Schafter",
     "value": "schafter2"
   },
   {
     "file": "schafter3/hero.webp",
-    "display": "Schafter 3",
+    "display": "Schafter V12",
     "value": "schafter3"
   },
   {
     "file": "schafter4/hero.webp",
-    "display": "Schafter 4",
+    "display": "Schafter LWB",
     "value": "schafter4"
   },
   {
     "file": "schafter5/hero.webp",
-    "display": "Schafter 5",
+    "display": "Schafter V12 (Armored)",
     "value": "schafter5"
   },
   {
     "file": "schafter6/hero.webp",
-    "display": "Schafter 6",
+    "display": "Schafter LWB (Armored)",
     "value": "schafter6"
   },
   {
     "file": "schlagen/hero.webp",
-    "display": "Schlagen",
+    "display": "Schlagen GT",
     "value": "schlagen"
   },
   {
     "file": "schwarzer/hero.webp",
-    "display": "Schwarzer",
+    "display": "Schwartzer",
     "value": "schwarzer"
   },
   {
@@ -3416,7 +3416,7 @@
   },
   {
     "file": "scrap/hero.webp",
-    "display": "Scrap",
+    "display": "Scrap Truck",
     "value": "scrap"
   },
   {
@@ -3431,27 +3431,27 @@
   },
   {
     "file": "seashark2/hero.webp",
-    "display": "Seashark 2",
+    "display": "Seashark",
     "value": "seashark2"
   },
   {
     "file": "seashark3/hero.webp",
-    "display": "Seashark 3",
+    "display": "Seashark",
     "value": "seashark3"
   },
   {
     "file": "seasparrow/hero.webp",
-    "display": "Seasparrow",
+    "display": "Sea Sparrow",
     "value": "seasparrow"
   },
   {
     "file": "seasparrow2/hero.webp",
-    "display": "Seasparrow 2",
+    "display": "Sparrow",
     "value": "seasparrow2"
   },
   {
     "file": "seasparrow3/hero.webp",
-    "display": "Seasparrow 3",
+    "display": "Sparrow",
     "value": "seasparrow3"
   },
   {
@@ -3461,37 +3461,37 @@
   },
   {
     "file": "seminole2/hero.webp",
-    "display": "Seminole 2",
+    "display": "Seminole Frontier",
     "value": "seminole2"
   },
   {
     "file": "sentinel/hero.webp",
-    "display": "Sentinel",
+    "display": "Sentinel XS",
     "value": "sentinel"
   },
   {
     "file": "sentinel2/hero.webp",
-    "display": "Sentinel 2",
+    "display": "Sentinel",
     "value": "sentinel2"
   },
   {
     "file": "sentinel3/hero.webp",
-    "display": "Sentinel 3",
+    "display": "Sentinel Classic",
     "value": "sentinel3"
   },
   {
     "file": "sentinel4/hero.webp",
-    "display": "Sentinel 4",
+    "display": "Sentinel Classic Widebody",
     "value": "sentinel4"
   },
   {
     "file": "sentinel5/hero.webp",
-    "display": "Sentinel 5",
+    "display": "Sentinel GTS",
     "value": "sentinel5"
   },
   {
     "file": "sentinel6/hero.webp",
-    "display": "Sentinel 6",
+    "display": "Sentinel XS4",
     "value": "sentinel6"
   },
   {
@@ -3501,7 +3501,7 @@
   },
   {
     "file": "seven70/hero.webp",
-    "display": "Seven70",
+    "display": "Seven-70",
     "value": "seven70"
   },
   {
@@ -3511,17 +3511,17 @@
   },
   {
     "file": "sheava/hero.webp",
-    "display": "Sheava",
+    "display": "ETR1",
     "value": "sheava"
   },
   {
     "file": "sheriff/hero.webp",
-    "display": "Sheriff",
+    "display": "Sheriff Cruiser",
     "value": "sheriff"
   },
   {
     "file": "sheriff2/hero.webp",
-    "display": "Sheriff 2",
+    "display": "Sheriff SUV",
     "value": "sheriff2"
   },
   {
@@ -3551,32 +3551,32 @@
   },
   {
     "file": "slamvan2/hero.webp",
-    "display": "Slamvan 2",
+    "display": "Lost Slamvan",
     "value": "slamvan2"
   },
   {
     "file": "slamvan3/hero.webp",
-    "display": "Slamvan 3",
+    "display": "Slamvan Custom",
     "value": "slamvan3"
   },
   {
     "file": "slamvan4/hero.webp",
-    "display": "Slamvan 4",
+    "display": "Apocalypse Slamvan",
     "value": "slamvan4"
   },
   {
     "file": "slamvan5/hero.webp",
-    "display": "Slamvan 5",
+    "display": "Future Shock Slamvan",
     "value": "slamvan5"
   },
   {
     "file": "slamvan6/hero.webp",
-    "display": "Slamvan 6",
+    "display": "Nightmare Slamvan",
     "value": "slamvan6"
   },
   {
     "file": "sm722/hero.webp",
-    "display": "Sm 722",
+    "display": "SM722",
     "value": "sm722"
   },
   {
@@ -3591,7 +3591,7 @@
   },
   {
     "file": "specter2/hero.webp",
-    "display": "Specter 2",
+    "display": "Specter Custom",
     "value": "specter2"
   },
   {
@@ -3601,7 +3601,7 @@
   },
   {
     "file": "speeder2/hero.webp",
-    "display": "Speeder 2",
+    "display": "Speeder",
     "value": "speeder2"
   },
   {
@@ -3611,17 +3611,17 @@
   },
   {
     "file": "speedo2/hero.webp",
-    "display": "Speedo 2",
+    "display": "Clown Van",
     "value": "speedo2"
   },
   {
     "file": "speedo4/hero.webp",
-    "display": "Speedo 4",
+    "display": "Speedo Custom",
     "value": "speedo4"
   },
   {
     "file": "speedo5/hero.webp",
-    "display": "Speedo 5",
+    "display": "Speedo Custom",
     "value": "speedo5"
   },
   {
@@ -3641,12 +3641,12 @@
   },
   {
     "file": "stalion/hero.webp",
-    "display": "Stalion",
+    "display": "Stallion",
     "value": "stalion"
   },
   {
     "file": "stalion2/hero.webp",
-    "display": "Stalion 2",
+    "display": "Burger Shot Stallion",
     "value": "stalion2"
   },
   {
@@ -3656,7 +3656,7 @@
   },
   {
     "file": "starling/hero.webp",
-    "display": "Starling",
+    "display": "LF-22 Starling",
     "value": "starling"
   },
   {
@@ -3666,12 +3666,12 @@
   },
   {
     "file": "stingergt/hero.webp",
-    "display": "Stingergt",
+    "display": "Stinger GT",
     "value": "stingergt"
   },
   {
     "file": "stingertt/hero.webp",
-    "display": "Stingertt",
+    "display": "Itali GTO Stinger TT",
     "value": "stingertt"
   },
   {
@@ -3681,12 +3681,12 @@
   },
   {
     "file": "stockade3/hero.webp",
-    "display": "Stockade 3",
+    "display": "Stockade",
     "value": "stockade3"
   },
   {
     "file": "stockade4/hero.webp",
-    "display": "Stockade 4",
+    "display": "Bobcat Security Stockade",
     "value": "stockade4"
   },
   {
@@ -3696,7 +3696,7 @@
   },
   {
     "file": "streamer216/hero.webp",
-    "display": "Streamer 216",
+    "display": "Streamer216",
     "value": "streamer216"
   },
   {
@@ -3711,7 +3711,7 @@
   },
   {
     "file": "strikeforce/hero.webp",
-    "display": "Strikeforce",
+    "display": "B-11 Strikeforce",
     "value": "strikeforce"
   },
   {
@@ -3726,7 +3726,7 @@
   },
   {
     "file": "stunt/hero.webp",
-    "display": "Stunt",
+    "display": "Mallard",
     "value": "stunt"
   },
   {
@@ -3736,7 +3736,7 @@
   },
   {
     "file": "submersible2/hero.webp",
-    "display": "Submersible 2",
+    "display": "Kraken",
     "value": "submersible2"
   },
   {
@@ -3751,17 +3751,17 @@
   },
   {
     "file": "sultan2/hero.webp",
-    "display": "Sultan 2",
+    "display": "Sultan Classic",
     "value": "sultan2"
   },
   {
     "file": "sultan3/hero.webp",
-    "display": "Sultan 3",
+    "display": "Sultan RS Classic",
     "value": "sultan3"
   },
   {
     "file": "sultanrs/hero.webp",
-    "display": "Sultanrs",
+    "display": "Sultan RS",
     "value": "sultanrs"
   },
   {
@@ -3771,17 +3771,17 @@
   },
   {
     "file": "superd/hero.webp",
-    "display": "Superd",
+    "display": "Super Diamond",
     "value": "superd"
   },
   {
     "file": "supervolito/hero.webp",
-    "display": "Supervolito",
+    "display": "SuperVolito",
     "value": "supervolito"
   },
   {
     "file": "supervolito2/hero.webp",
-    "display": "Supervolito 2",
+    "display": "SuperVolito Carbon",
     "value": "supervolito2"
   },
   {
@@ -3796,12 +3796,12 @@
   },
   {
     "file": "surfer2/hero.webp",
-    "display": "Surfer 2",
+    "display": "Surfer",
     "value": "surfer2"
   },
   {
     "file": "surfer3/hero.webp",
-    "display": "Surfer 3",
+    "display": "Surfer Custom",
     "value": "surfer3"
   },
   {
@@ -3821,7 +3821,7 @@
   },
   {
     "file": "swift2/hero.webp",
-    "display": "Swift 2",
+    "display": "Swift Deluxe",
     "value": "swift2"
   },
   {
@@ -3836,12 +3836,12 @@
   },
   {
     "file": "taco/hero.webp",
-    "display": "Taco",
+    "display": "Taco Van",
     "value": "taco"
   },
   {
     "file": "tahoma/hero.webp",
-    "display": "Tahoma",
+    "display": "Tahoma Coupe",
     "value": "tahoma"
   },
   {
@@ -3851,7 +3851,7 @@
   },
   {
     "file": "tailgater2/hero.webp",
-    "display": "Tailgater 2",
+    "display": "Tailgater S",
     "value": "tailgater2"
   },
   {
@@ -3866,32 +3866,32 @@
   },
   {
     "file": "tampa2/hero.webp",
-    "display": "Tampa 2",
+    "display": "Drift Tampa",
     "value": "tampa2"
   },
   {
     "file": "tampa3/hero.webp",
-    "display": "Tampa 3",
+    "display": "Weaponized Tampa",
     "value": "tampa3"
   },
   {
     "file": "tampa4/hero.webp",
-    "display": "Tampa 4",
+    "display": "Tampa GT",
     "value": "tampa4"
   },
   {
     "file": "tanker/hero.webp",
-    "display": "Tanker",
+    "display": "Trailer",
     "value": "tanker"
   },
   {
     "file": "tanker2/hero.webp",
-    "display": "Tanker 2",
+    "display": "tanker2",
     "value": "tanker2"
   },
   {
     "file": "tankercar/hero.webp",
-    "display": "Tankercar",
+    "display": "Freight Train",
     "value": "tankercar"
   },
   {
@@ -3906,12 +3906,12 @@
   },
   {
     "file": "technical2/hero.webp",
-    "display": "Technical 2",
+    "display": "Technical Aqua",
     "value": "technical2"
   },
   {
     "file": "technical3/hero.webp",
-    "display": "Technical 3",
+    "display": "Technical Custom",
     "value": "technical3"
   },
   {
@@ -3921,17 +3921,17 @@
   },
   {
     "file": "tenf/hero.webp",
-    "display": "Tenf",
+    "display": "10F",
     "value": "tenf"
   },
   {
     "file": "tenf2/hero.webp",
-    "display": "Tenf 2",
+    "display": "10F Widebody",
     "value": "tenf2"
   },
   {
     "file": "terbyte/hero.webp",
-    "display": "Terbyte",
+    "display": "Terrorbyte",
     "value": "terbyte"
   },
   {
@@ -3966,12 +3966,12 @@
   },
   {
     "file": "tiptruck/hero.webp",
-    "display": "Tiptruck",
+    "display": "Tipper",
     "value": "tiptruck"
   },
   {
     "file": "tiptruck2/hero.webp",
-    "display": "Tiptruck 2",
+    "display": "Tipper",
     "value": "tiptruck2"
   },
   {
@@ -3981,7 +3981,7 @@
   },
   {
     "file": "titan2/hero.webp",
-    "display": "Titan 2",
+    "display": "Titan 250 D",
     "value": "titan2"
   },
   {
@@ -3996,7 +3996,7 @@
   },
   {
     "file": "torero2/hero.webp",
-    "display": "Torero 2",
+    "display": "Torero XO",
     "value": "torero2"
   },
   {
@@ -4006,27 +4006,27 @@
   },
   {
     "file": "tornado2/hero.webp",
-    "display": "Tornado 2",
+    "display": "Tornado",
     "value": "tornado2"
   },
   {
     "file": "tornado3/hero.webp",
-    "display": "Tornado 3",
+    "display": "Tornado",
     "value": "tornado3"
   },
   {
     "file": "tornado4/hero.webp",
-    "display": "Tornado 4",
+    "display": "Tornado",
     "value": "tornado4"
   },
   {
     "file": "tornado5/hero.webp",
-    "display": "Tornado 5",
+    "display": "Tornado Custom",
     "value": "tornado5"
   },
   {
     "file": "tornado6/hero.webp",
-    "display": "Tornado 6",
+    "display": "Tornado Rat Rod",
     "value": "tornado6"
   },
   {
@@ -4036,7 +4036,7 @@
   },
   {
     "file": "toro2/hero.webp",
-    "display": "Toro 2",
+    "display": "Toro",
     "value": "toro2"
   },
   {
@@ -4046,42 +4046,42 @@
   },
   {
     "file": "tourbus/hero.webp",
-    "display": "Tourbus",
+    "display": "Tour Bus",
     "value": "tourbus"
   },
   {
     "file": "towtruck/hero.webp",
-    "display": "Towtruck",
+    "display": "Tow Truck",
     "value": "towtruck"
   },
   {
     "file": "towtruck2/hero.webp",
-    "display": "Towtruck 2",
+    "display": "Tow Truck",
     "value": "towtruck2"
   },
   {
     "file": "towtruck3/hero.webp",
-    "display": "Towtruck 3",
+    "display": "Tow Truck",
     "value": "towtruck3"
   },
   {
     "file": "towtruck4/hero.webp",
-    "display": "Towtruck 4",
+    "display": "Tow Truck",
     "value": "towtruck4"
   },
   {
     "file": "tr2/hero.webp",
-    "display": "Tr 2",
+    "display": "Trailer",
     "value": "tr2"
   },
   {
     "file": "tr3/hero.webp",
-    "display": "Tr 3",
+    "display": "Trailer",
     "value": "tr3"
   },
   {
     "file": "tr4/hero.webp",
-    "display": "Tr 4",
+    "display": "Trailer",
     "value": "tr4"
   },
   {
@@ -4091,102 +4091,102 @@
   },
   {
     "file": "tractor2/hero.webp",
-    "display": "Tractor 2",
+    "display": "Fieldmaster",
     "value": "tractor2"
   },
   {
     "file": "tractor3/hero.webp",
-    "display": "Tractor 3",
+    "display": "Fieldmaster",
     "value": "tractor3"
   },
   {
     "file": "trailerlarge/hero.webp",
-    "display": "Trailerlarge",
+    "display": "Mobile Operations Center",
     "value": "trailerlarge"
   },
   {
     "file": "trailerlogs/hero.webp",
-    "display": "Trailerlogs",
+    "display": "Trailer",
     "value": "trailerlogs"
   },
   {
     "file": "trailers/hero.webp",
-    "display": "Trailers",
+    "display": "Trailer",
     "value": "trailers"
   },
   {
     "file": "trailers2/hero.webp",
-    "display": "Trailers 2",
+    "display": "Trailer",
     "value": "trailers2"
   },
   {
     "file": "trailers3/hero.webp",
-    "display": "Trailers 3",
+    "display": "Trailer",
     "value": "trailers3"
   },
   {
     "file": "trailers4/hero.webp",
-    "display": "Trailers 4",
+    "display": "Trailer",
     "value": "trailers4"
   },
   {
     "file": "trailers5/hero.webp",
-    "display": "Trailers 5",
+    "display": "Trailer",
     "value": "trailers5"
   },
   {
     "file": "trailersmall/hero.webp",
-    "display": "Trailersmall",
+    "display": "Trailer",
     "value": "trailersmall"
   },
   {
     "file": "trailersmall2/hero.webp",
-    "display": "Trailersmall 2",
+    "display": "Anti-Aircraft Trailer",
     "value": "trailersmall2"
   },
   {
     "file": "trash/hero.webp",
-    "display": "Trash",
+    "display": "Trashmaster",
     "value": "trash"
   },
   {
     "file": "trash2/hero.webp",
-    "display": "Trash 2",
+    "display": "Trashmaster",
     "value": "trash2"
   },
   {
     "file": "trflat/hero.webp",
-    "display": "Trflat",
+    "display": "Trailer",
     "value": "trflat"
   },
   {
     "file": "trflat2/hero.webp",
-    "display": "Trflat 2",
+    "display": "Trailer",
     "value": "trflat2"
   },
   {
     "file": "tribike/hero.webp",
-    "display": "Tribike",
+    "display": "Whippet Race Bike",
     "value": "tribike"
   },
   {
     "file": "tribike2/hero.webp",
-    "display": "Tribike 2",
+    "display": "Endurex Race Bike",
     "value": "tribike2"
   },
   {
     "file": "tribike3/hero.webp",
-    "display": "Tribike 3",
+    "display": "Tri-Cycles Race Bike",
     "value": "tribike3"
   },
   {
     "file": "trophytruck/hero.webp",
-    "display": "Trophytruck",
+    "display": "Trophy Truck",
     "value": "trophytruck"
   },
   {
     "file": "trophytruck2/hero.webp",
-    "display": "Trophytruck 2",
+    "display": "Desert Raid",
     "value": "trophytruck2"
   },
   {
@@ -4196,12 +4196,12 @@
   },
   {
     "file": "tropic2/hero.webp",
-    "display": "Tropic 2",
+    "display": "Tropic",
     "value": "tropic2"
   },
   {
     "file": "tropos/hero.webp",
-    "display": "Tropos",
+    "display": "Tropos Rallye",
     "value": "tropos"
   },
   {
@@ -4221,32 +4221,32 @@
   },
   {
     "file": "tulip2/hero.webp",
-    "display": "Tulip 2",
+    "display": "Tulip M-100",
     "value": "tulip2"
   },
   {
     "file": "turismo2/hero.webp",
-    "display": "Turismo 2",
+    "display": "Turismo Classic",
     "value": "turismo2"
   },
   {
     "file": "turismo3/hero.webp",
-    "display": "Turismo 3",
+    "display": "Turismo Omaggio",
     "value": "turismo3"
   },
   {
     "file": "turismor/hero.webp",
-    "display": "Turismor",
+    "display": "Turismo R",
     "value": "turismor"
   },
   {
     "file": "tvtrailer/hero.webp",
-    "display": "Tvtrailer",
+    "display": "Trailer",
     "value": "tvtrailer"
   },
   {
     "file": "tvtrailer2/hero.webp",
-    "display": "Tvtrailer 2",
+    "display": "Trailer",
     "value": "tvtrailer2"
   },
   {
@@ -4261,22 +4261,22 @@
   },
   {
     "file": "uranus/hero.webp",
-    "display": "Uranus",
+    "display": "Uranus LozSpeed",
     "value": "uranus"
   },
   {
     "file": "utillitruck/hero.webp",
-    "display": "Utillitruck",
+    "display": "Utility Truck",
     "value": "utillitruck"
   },
   {
     "file": "utillitruck2/hero.webp",
-    "display": "Utillitruck 2",
+    "display": "Utility Truck",
     "value": "utillitruck2"
   },
   {
     "file": "utillitruck3/hero.webp",
-    "display": "Utillitruck 3",
+    "display": "Utility Truck",
     "value": "utillitruck3"
   },
   {
@@ -4306,7 +4306,7 @@
   },
   {
     "file": "valkyrie2/hero.webp",
-    "display": "Valkyrie 2",
+    "display": "Valkyrie MOD.0",
     "value": "valkyrie2"
   },
   {
@@ -4321,7 +4321,7 @@
   },
   {
     "file": "velenogt/hero.webp",
-    "display": "Velenogt",
+    "display": "Veleno GT",
     "value": "velenogt"
   },
   {
@@ -4331,12 +4331,12 @@
   },
   {
     "file": "velum2/hero.webp",
-    "display": "Velum 2",
+    "display": "Velum 5-Seater",
     "value": "velum2"
   },
   {
     "file": "verlierer2/hero.webp",
-    "display": "Verlierer 2",
+    "display": "Verlierer",
     "value": "verlierer2"
   },
   {
@@ -4356,12 +4356,12 @@
   },
   {
     "file": "veto/hero.webp",
-    "display": "Veto",
+    "display": "Veto Classic",
     "value": "veto"
   },
   {
     "file": "veto2/hero.webp",
-    "display": "Veto 2",
+    "display": "Veto Modern",
     "value": "veto2"
   },
   {
@@ -4371,12 +4371,12 @@
   },
   {
     "file": "vigero2/hero.webp",
-    "display": "Vigero 2",
+    "display": "Vigero ZX",
     "value": "vigero2"
   },
   {
     "file": "vigero3/hero.webp",
-    "display": "Vigero 3",
+    "display": "Vigero ZX Convertible",
     "value": "vigero3"
   },
   {
@@ -4396,12 +4396,12 @@
   },
   {
     "file": "virgo2/hero.webp",
-    "display": "Virgo 2",
+    "display": "Virgo Classic Custom",
     "value": "virgo2"
   },
   {
     "file": "virgo3/hero.webp",
-    "display": "Virgo 3",
+    "display": "Virgo Classic",
     "value": "virgo3"
   },
   {
@@ -4426,7 +4426,7 @@
   },
   {
     "file": "vivanite2/hero.webp",
-    "display": "Vivanite 2",
+    "display": "Vivanite",
     "value": "vivanite2"
   },
   {
@@ -4446,17 +4446,17 @@
   },
   {
     "file": "voltic2/hero.webp",
-    "display": "Voltic 2",
+    "display": "Rocket Voltic",
     "value": "voltic2"
   },
   {
     "file": "voodoo/hero.webp",
-    "display": "Voodoo",
+    "display": "Voodoo Custom",
     "value": "voodoo"
   },
   {
     "file": "voodoo2/hero.webp",
-    "display": "Voodoo 2",
+    "display": "Voodoo",
     "value": "voodoo2"
   },
   {
@@ -4471,7 +4471,7 @@
   },
   {
     "file": "vstr/hero.webp",
-    "display": "Vstr",
+    "display": "V-STR",
     "value": "vstr"
   },
   {
@@ -4486,7 +4486,7 @@
   },
   {
     "file": "warrener2/hero.webp",
-    "display": "Warrener 2",
+    "display": "Warrener HKR",
     "value": "warrener2"
   },
   {
@@ -4506,7 +4506,7 @@
   },
   {
     "file": "weevil2/hero.webp",
-    "display": "Weevil 2",
+    "display": "Weevil Custom",
     "value": "weevil2"
   },
   {
@@ -4516,7 +4516,7 @@
   },
   {
     "file": "windsor2/hero.webp",
-    "display": "Windsor 2",
+    "display": "Windsor Drop",
     "value": "windsor2"
   },
   {
@@ -4536,22 +4536,22 @@
   },
   {
     "file": "xa21/hero.webp",
-    "display": "Xa21",
+    "display": "XA-21",
     "value": "xa21"
   },
   {
     "file": "xls/hero.webp",
-    "display": "Xls",
+    "display": "XLS",
     "value": "xls"
   },
   {
     "file": "xls2/hero.webp",
-    "display": "Xls 2",
+    "display": "XLS (Armored)",
     "value": "xls2"
   },
   {
     "file": "xtreme/hero.webp",
-    "display": "Xtreme",
+    "display": "X-treme",
     "value": "xtreme"
   },
   {
@@ -4561,17 +4561,17 @@
   },
   {
     "file": "yosemite1500/hero.webp",
-    "display": "Yosemite1500",
+    "display": "Yosemite 1500",
     "value": "yosemite1500"
   },
   {
     "file": "yosemite2/hero.webp",
-    "display": "Yosemite 2",
+    "display": "Drift Yosemite",
     "value": "yosemite2"
   },
   {
     "file": "yosemite3/hero.webp",
-    "display": "Yosemite 3",
+    "display": "Yosemite Rancher",
     "value": "yosemite3"
   },
   {
@@ -4581,27 +4581,27 @@
   },
   {
     "file": "youga2/hero.webp",
-    "display": "Youga 2",
+    "display": "Youga Classic",
     "value": "youga2"
   },
   {
     "file": "youga3/hero.webp",
-    "display": "Youga 3",
+    "display": "Youga Classic 4x4",
     "value": "youga3"
   },
   {
     "file": "youga4/hero.webp",
-    "display": "Youga 4",
+    "display": "Youga Custom",
     "value": "youga4"
   },
   {
     "file": "youga5/hero.webp",
-    "display": "Youga 5",
+    "display": "Youga Custom",
     "value": "youga5"
   },
   {
     "file": "z190/hero.webp",
-    "display": "Z190",
+    "display": "190z",
     "value": "z190"
   },
   {
@@ -4626,22 +4626,22 @@
   },
   {
     "file": "zion2/hero.webp",
-    "display": "Zion 2",
+    "display": "Zion Cabrio",
     "value": "zion2"
   },
   {
     "file": "zion3/hero.webp",
-    "display": "Zion 3",
+    "display": "Zion Classic",
     "value": "zion3"
   },
   {
     "file": "zombiea/hero.webp",
-    "display": "Zombiea",
+    "display": "Zombie Bobber",
     "value": "zombiea"
   },
   {
     "file": "zombieb/hero.webp",
-    "display": "Zombieb",
+    "display": "Zombie Chopper",
     "value": "zombieb"
   },
   {
@@ -4651,27 +4651,27 @@
   },
   {
     "file": "zr350/hero.webp",
-    "display": "Zr350",
+    "display": "ZR350",
     "value": "zr350"
   },
   {
     "file": "zr380/hero.webp",
-    "display": "Zr380",
+    "display": "Apocalypse ZR380",
     "value": "zr380"
   },
   {
     "file": "zr3802/hero.webp",
-    "display": "Zr 3802",
+    "display": "Future Shock ZR380",
     "value": "zr3802"
   },
   {
     "file": "zr3803/hero.webp",
-    "display": "Zr 3803",
+    "display": "Nightmare ZR380",
     "value": "zr3803"
   },
   {
     "file": "ztype/hero.webp",
-    "display": "Ztype",
+    "display": "Z-Type",
     "value": "ztype"
   }
 ]
