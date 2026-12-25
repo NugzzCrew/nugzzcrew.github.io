@@ -392,6 +392,12 @@ const vehicleSets = [
           </div>
           <div>
             <label class="block text-[10px] text-gold uppercase font-black mb-1">Tire Design:</label>
+            <div id="customTireWrap" class="hidden mb-2">
+              <label class="flex items-center gap-2 text-sm text-white">
+                <input type="checkbox" id="customTire" class="accent-gold" />
+                Custom Tire
+              </label>
+            </div>
             <select id="tires" class="w-full bg-black border border-zinc-800 rounded-lg p-3 text-white text-sm outline-none focus:border-gold" disabled>
               <option value="None" data-file="none" selected>-- Select Wheel Category First --</option>
             </select>
@@ -630,18 +636,26 @@ const vehicleSets = [
       return;
     }
 
-    // Style selected — show single rim with tire design from local files
+    // Style selected — show single rim
     grid.classList.add("hidden");
     grid.innerHTML = "";
-    const catFolder = cat.toLowerCase().replace(/ /g, "").replace("bennys", "bennys");
     const folderMap = {"Bennys Bespoke": "bennysbespoke", "Bennys Originals": "bennysoriginals", "High End": "highend"};
     const folder = folderMap[cat] || cat.toLowerCase().replace(/ /g, "");
-    let filename = cat.replace(/ /g, "_") + "_" + style.replace(/ /g, "_");
-    if (tireVal && tireVal !== "None" && tireVal !== "") {
-      const cleanTire = tireVal.replace(/[()]/g, "").replace(/[\/]/g, "_").replace(/ /g, "_");
-      filename += "_" + cleanTire;
+    let filename = "";
+    if (cat === "Bike") {
+      const entries = wheelCategories["Bike"] || [];
+      const entry = entries.find(e => e.name === style);
+      const useCustom = document.getElementById("customTire")?.checked && entry?.custom;
+      const model = useCustom ? entry.custom : (entry?.model || style);
+      filename = model + ".webp";
+    } else {
+      filename = cat.replace(/ /g, "_") + "_" + style.replace(/ /g, "_");
+      if (tireVal && tireVal !== "None" && tireVal !== "") {
+        const cleanTire = tireVal.replace(/[()]/g, "").replace(/[\/]/g, "_").replace(/ /g, "_");
+        filename += "_" + cleanTire;
+      }
+      filename += ".webp";
     }
-    filename += ".webp";
     full.src = `/images/wheels/${folder}/${filename}`;
     full.classList.remove("hidden");
   }
@@ -692,8 +706,12 @@ const vehicleSets = [
       });
     }
     if (!styles.length) styles = wheelCategories[cat] || [];
+    // Normalize: Bike entries are objects {name, model, custom}, others are strings
+    styles = styles.map(s => typeof s === "object" ? s.name : s);
     sel.innerHTML = '<option value="">-- Select --</option>' + styles.map((s) => `<option value="${s}">${s}</option>`).join("");
     populateTiresForCategory(cat);
+    const ctWrap = document.getElementById("customTireWrap");
+    if (ctWrap) ctWrap.classList.toggle("hidden", cat !== "Bike");
     updateRimThumb();
     const wrap = document.getElementById("activatorWrapper");
     wrap.classList.add("hidden"); document.getElementById("activator").checked = false;
@@ -756,6 +774,7 @@ const vehicleSets = [
     document.getElementById(id).addEventListener("change", refreshPreviews);
   });
 
+  document.getElementById("customTire")?.addEventListener("change", () => updateRimThumb());
   document.getElementById("rimStyle").addEventListener("change", (e) => {
     updateRimThumb();
     const wrap = document.getElementById("activatorWrapper");
