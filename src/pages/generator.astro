@@ -139,7 +139,7 @@ const vehicleSets = [
           <p id="vehicleSelectedLabel" class="text-[10px] text-zinc-400 mt-2 min-h-[1.2em]"></p>
           <div id="vehiclePreviewWrap" class="mt-3 hidden">
             <div class="relative w-full rounded-lg border border-zinc-700 overflow-hidden bg-black">
-              <img id="vehiclePreviewImg" src="" alt="Vehicle" class="h-64 mx-auto object-contain" />
+              <div id="vehiclePreviewImg" class="h-64 w-full mx-auto bg-contain bg-center bg-no-repeat" style="background-size: 600% 600%;"></div>
             </div>
           </div>
           <div id="driftWrapper" class="hidden mt-3 p-3 bg-zinc-800/50 rounded-lg border border-zinc-700">
@@ -1218,10 +1218,21 @@ Livery: ${get("livery") || "None"}`;
     const img = document.getElementById("vehiclePreviewImg");
     const wrap = document.getElementById("vehiclePreviewWrap");
     if (v.file) {
-      img.src = `/images/vehicle-renders/${v.file}`;
+      const model = v.file.split("/")[0];
+      img.style.backgroundImage = `url(/images/vehicle-renders/${model}/turntable.webp)`;
+      img.style.backgroundPosition = "0% 0%";
     }
-    img.alt = v.display;
     wrap.classList.remove("hidden");
+    // Hover rotation
+    img.onmousemove = (e) => {
+      const rect = img.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width;
+      const frame = Math.floor(x * 36) % 36;
+      const col = frame % 6;
+      const row = Math.floor(frame / 6);
+      img.style.backgroundPosition = `${col * 20}% ${row * 20}%`;
+    };
+    img.onmouseleave = () => { img.style.backgroundPosition = "0% 0%"; };
     document.getElementById("vehicleDropdown").classList.add("hidden");
     updateNextButton();
   }
