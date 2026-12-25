@@ -1218,7 +1218,7 @@ Livery: ${get("livery") || "None"}`;
     const img = document.getElementById("vehiclePreviewImg");
     const wrap = document.getElementById("vehiclePreviewWrap");
     if (v.file) {
-      img.src = `/images/Vehicles/${v.file}`;
+      img.src = `/images/vehicle-renders/${v.file}`;
     }
     img.alt = v.display;
     wrap.classList.remove("hidden");
