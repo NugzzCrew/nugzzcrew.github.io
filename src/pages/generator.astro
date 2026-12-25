@@ -1,1 +1,69 @@
-PLACEHOLDER_WILL_BE_REPLACED
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import colors from "../data/colors.json";
+import vehicles from "../data/vehicles.json";
+import rimData from "../data/rim-data.json";
+
+const unselectedSecondary = colors.filter((c) => c.secondary === "unselected");
+const allUnselected = colors.filter(
+  (c) => c.primary === "unselected" || c.secondary === "unselected" || c.pearl === "unselected" || c.rim === "unselected"
+);
+
+const wheelCategories = rimData.categories;
+const rimPaths = rimData.paths;
+
+const lightColors = [
+  { name: "White", rgb: "222, 222, 255" },
+  { name: "Pure White", rgb: "255, 255, 255" },
+  { name: "Blue", rgb: "2, 21, 255" },
+  { name: "Electric Blue", rgb: "3, 83, 255" },
+  { name: "Mint Green", rgb: "0, 255, 140" },
+  { name: "Lime Green", rgb: "94, 255, 1" },
+  { name: "Yellow", rgb: "255, 255, 0" },
+  { name: "Golden Shower", rgb: "255, 150, 5" },
+  { name: "Orange", rgb: "255, 62, 0" },
+  { name: "Red", rgb: "255, 1, 1" },
+  { name: "Pony Pink", rgb: "255, 50, 100" },
+  { name: "Hot Pink", rgb: "255, 5, 190" },
+  { name: "Purple", rgb: "35, 1, 255" },
+  { name: "Black Light", rgb: "15, 3, 255" }
+];
+
+const windowTints = ["Clear", "Green"];
+const plateStyles = ["Blue on White 1", "Blue on White 2", "Blue on White 3", "Yellow on Blue", "Yellow on Black", "North Yankton"];
+const neonOptions = ["None", "Match Headlights", "Pure White", "Blue", "Electric Blue", "Mint Green", "Lime Green", "Yellow", "Golden Shower", "Orange", "Red", "Pony Pink", "Hot Pink", "Purple", "Black Light", "Custom RGB"];
+
+const tireDesignMap = {
+  "Bennys Bespoke": ["White Lines", "Classic White Wall", "Retro White Wall", "Red Lines", "Blue Lines", "Atomic"],
+  "Bennys Originals": [],
+  "Bike": [],
+  "High End": [],
+  "Lowrider": [],
+  "Muscle": [],
+  "Offroad": [],
+  "Race": ["Atomic (Blue/White)", "Atomic (White)", "Fukaru White", "Fukaru Red", "Chepalle Yellow", "Chepalle Green"],
+  "Sport": [],
+  "Street": ["Atomic White", "Atomic Yellow", "Fukaru White", "Fukaru Red", "Chepalle Yellow", "Chepalle Green"],
+  "SUV": [],
+  "Track": ["Atomic White", "Atomic Yellow", "Fukaru White", "Fukaru Red", "Chepalle Yellow", "Chepalle Green"],
+  "Tuner": []
+};
+
+const tireSuffixMap = {
+  "White Lines": "b",
+  "Classic White Wall": "c",
+  "Retro White Wall": "d",
+  "Red Lines": "e",
+  "Blue Lines": "f",
+  "Atomic": "g",
+  "Atomic (Blue/White)": "a",
+  "Atomic (White)": "b",
+  "Fukaru White": "c",
+  "Fukaru Red": "d",
+  "Chepalle Yellow": "e",
+  "Chepalle Green": "f",
+  "Atomic Yellow": "c"
+};
+
+const tireSmokeOptions = ["Match Headlights", "Match Neon", "Patriot", "Custom RGB"];
+---
